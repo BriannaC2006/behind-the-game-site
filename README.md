@@ -6,7 +6,7 @@ This public repository is reserved for approved static website releases. The sou
 
 ## Current state
 
-GitHub Pages uses GitHub Actions. No website release has been deployed yet. The initial repository contains only publishing infrastructure; it does not include an article or its media.
+GitHub Pages uses GitHub Actions. The first release is a brand introduction page. It includes no articles, game screenshots or third-party artwork. Article publication remains subject to editorial approval and verified media rights.
 
 ## Release process
 
