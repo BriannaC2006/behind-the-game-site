@@ -1,0 +1,2 @@
+site/** linguist-generated=true -whitespace
+site/_next/** -diff

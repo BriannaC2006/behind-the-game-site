@@ -1,19 +1,21 @@
-# Behind the Game · Public static site
+# Behind the Game
 
 游戏之外，还有故事。
 
-This public repository is reserved for approved static website releases. The source application, local CMS, private drafts, revision archive, research notes, credentials and databases remain in a separate private repository.
+Website: https://briannac2006.github.io/behind-the-game-site/
 
-## Current state
+This repository contains the approved static export of the existing Behind the Game website. It preserves the site's established design, navigation and column layouts. The current release publishes one research article, **《纪念碑谷背后的艺术世界》**, with 17 references. Previously withdrawn sample content has not been republished; columns with no published items display their existing empty states.
 
-GitHub Pages uses GitHub Actions. The first release is a brand introduction page. It includes no articles, game screenshots or third-party artwork. Article publication remains subject to editorial approval and verified media rights.
+The website includes Home, News, Features, Reviews, Media, Collections, article search, About and the full article reader. The authenticated CMS, unpublished drafts, editorial history, private research, accounts and databases remain local or in the separate private source repository.
 
-## Release process
+## Media
 
-1. Review and publish the intended article revision in the local CMS. Verify sources and record the right to use every image.
-2. Export for exactly `https://briannac2006.github.io/behind-the-game-site/`.
-3. Transfer only the validated `site/` and `release.json` from the release package. Keep private CMS data and content archives out of this repository.
-4. Submit release updates on a separate branch through a Pull Request. Validate with `node verify-static.mjs .` before review.
-5. After approval, manually run **Verify and publish approved static release**. A push does not automatically deploy. Missing or invalid release files fail before upload.
+See [MEDIA-CREDITS.md](MEDIA-CREDITS.md) and each image's on-page source and copyright disclosure. Official game press images are recorded for this site's editorial coverage of the depicted games; they are not marked as openly licensed and this basis does not extend to merchandise, audio/video rehosting or social-media derivatives. Artwork and photographic licenses retain their individual conditions. No AI redraws substitute for game screenshots or original artwork.
 
-The public website is distinct from the repository. Enabling Pages does not mean an article has been published or a website release deployed.
+## Releases
+
+- The public source of truth for this deployment is `site/` plus its SHA-256 allowlist in `release.json`.
+- Validate using `node verify-static.mjs .`.
+- Submit updates on separate branches through Pull Requests.
+- After review, manually run **Verify and publish approved static release**. Pushes do not automatically deploy.
+- Deploy only `site/`, never the source CMS checkout, its database or a private editorial archive.
