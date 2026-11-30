@@ -1,0 +1,11 @@
+node_modules/
+.env*
+.cms*/
+content-archive/
+*.sqlite*
+*.db
+*.pem
+*.key
+*.zip
+*.log
+.DS_Store
