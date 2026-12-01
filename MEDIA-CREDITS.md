@@ -118,3 +118,7 @@ Original: https://www.monumentvalleygame.com/presskit/mv3-presskit.zip
 
 Source: [ustwo games 官方 press kit](https://www.monumentvalleygame.com/)
 Original: https://www.monumentvalleygame.com/presskit/mv3-presskit.zip
+
+## Machinarium text-only release — 2026-11-30
+
+No Machinarium game screenshots, album artwork, film stills or art reproductions are included. Source-page access and a press-kit link are not treated as reuse permission. The article links to Floex’s official Bandcamp page for listening; it does not embed or rehost the audio or cover. Existing Monument Valley image credits and permissions remain unchanged.
