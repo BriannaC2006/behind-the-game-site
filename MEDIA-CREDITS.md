@@ -119,6 +119,26 @@ Original: https://www.monumentvalleygame.com/presskit/mv3-presskit.zip
 Source: [ustwo games 官方 press kit](https://www.monumentvalleygame.com/)
 Original: https://www.monumentvalleygame.com/presskit/mv3-presskit.zip
 
-## Machinarium text-only release — 2026-11-30
+## Machinarium illustrated release — 2026-12-01
 
-No Machinarium game screenshots, album artwork, film stills or art reproductions are included. Source-page access and a press-kit link are not treated as reuse permission. The article links to Floex’s official Bandcamp page for listening; it does not embed or rehost the audio or cover. Existing Monument Valley image credits and permissions remain unchanged.
+The approved article retains its original URL and all 12 references. The game screenshots and album product art whose reuse permission remains unconfirmed are not included. No AI-generated image substitutes for game art. Official game material is accessible through its original external pages.
+
+### inbox-fd4c96c2748e9e457b5aaca95b2fac56d601fba0.webp
+
+Leonardo da Vinci（1452–1519）；Commons 标为 Public Domain / PD-Art、Public Domain Mark 1.0；保留出处与原作署名。
+
+[Source and rights record](https://commons.wikimedia.org/wiki/File:Vinci,_Leonardo_Da_-_Volano_(meccanica).jpg)
+
+### inbox-7c2dce29efd0096bc13f747803051fdb6fca9c94.webp
+
+W. J. Baker / New York Public Library；Commons 文件页标为公共领域原件的机械扫描；保留出处与作者。
+
+[Source and rights record](https://commons.wikimedia.org/wiki/File:Factory,_interior_view,_by_W._J._Baker.jpg)
+
+### inbox-1c33c0902eb3e9ad46ea12cb6f964147ce02a487.webp
+
+© Nikola.frollova · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ 。仅缩放及 WebP 格式转换；本图沿用 CC BY-SA 4.0，不表示作者为本站背书。
+
+[Source and rights record](https://commons.wikimedia.org/wiki/File:Floex_2015.jpg)
+
+The factory photograph is identified in its source record as a public-domain scan of a US public-domain original. The Floex portrait is by Nikola.frollova; its image remains under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) with resize/WebP conversion noted. Existing Monument Valley credits remain unchanged.
