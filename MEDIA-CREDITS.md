@@ -119,26 +119,82 @@ Original: https://www.monumentvalleygame.com/presskit/mv3-presskit.zip
 Source: [ustwo games 官方 press kit](https://www.monumentvalleygame.com/)
 Original: https://www.monumentvalleygame.com/presskit/mv3-presskit.zip
 
-## Machinarium illustrated release — 2026-12-01
+## Machinarium game scenes and soundtrack — 2026-12-01
 
-The approved article retains its original URL and all 12 references. The game screenshots and album product art whose reuse permission remains unconfirmed are not included. No AI-generated image substitutes for game art. Official game material is accessible through its original external pages.
+Six real game scene images are supplied through the [Amanita Design game page](https://amanita-design.net/games/machinarium.html) → [official Machinarium Press Kit](https://drive.google.com/drive/folders/1kKVV4ReSEL3eDIwZ3Pq5HwqUQE8wtuLz) → scenes. Their specific use in this website article is recorded as press-editorial, not an open license or a grant for merchandise or social-media derivatives. All are proportional WebP conversions; no AI redraws.
 
-### inbox-fd4c96c2748e9e457b5aaca95b2fac56d601fba0.webp
+### inbox-00b2b875ff0f511584b17f48745c13a3f0a90b3a.webp
 
-Leonardo da Vinci（1452–1519）；Commons 标为 Public Domain / PD-Art、Public Domain Mark 1.0；保留出处与原作署名。
+Amanita Design · Machinarium 官方媒体包 / scenes / Machinarium_namesti.jpg · Amanita Design
 
-[Source and rights record](https://commons.wikimedia.org/wiki/File:Vinci,_Leonardo_Da_-_Volano_(meccanica).jpg)
+© Amanita Design，保留所有权利。来自权利人官方媒体包，仅用于本站《机械迷城》编辑研究报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Original source and rights record](https://drive.google.com/file/d/1FcKTC2NoqQIwF5yXtUwufX4KwyzUBuFR/view)
 
 ### inbox-7c2dce29efd0096bc13f747803051fdb6fca9c94.webp
 
+New York Public Library / Wikimedia Commons · W. J. Baker
+
 W. J. Baker / New York Public Library；Commons 文件页标为公共领域原件的机械扫描；保留出处与作者。
 
-[Source and rights record](https://commons.wikimedia.org/wiki/File:Factory,_interior_view,_by_W._J._Baker.jpg)
+[Original source and rights record](https://commons.wikimedia.org/wiki/File:Factory,_interior_view,_by_W._J._Baker.jpg)
+
+### inbox-256657eabb9d902ad6891ca1082910d70cec8fcc.webp
+
+Amanita Design · Machinarium 官方媒体包 / scenes / Machinarium_dno.jpg · Amanita Design
+
+© Amanita Design，保留所有权利。来自权利人官方媒体包，仅用于本站《机械迷城》编辑研究报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Original source and rights record](https://drive.google.com/file/d/1mKpocfrQMyU4tsRN0H7gKlZC0PGVd3wk/view)
+
+### inbox-fd4c96c2748e9e457b5aaca95b2fac56d601fba0.webp
+
+Wikimedia Commons；书籍扫描，原作达芬奇 · Leonardo da Vinci
+
+Leonardo da Vinci（1452–1519）；Commons 标为 Public Domain / PD-Art、Public Domain Mark 1.0；保留出处与原作署名。
+
+[Original source and rights record](https://commons.wikimedia.org/wiki/File:Vinci,_Leonardo_Da_-_Volano_(meccanica).jpg)
+
+### inbox-19324f4299c775907877649d12496d8615839b58.webp
+
+Amanita Design · Machinarium 官方媒体包 / scenes / Machinarium_vodarna.jpg · Amanita Design
+
+© Amanita Design，保留所有权利。来自权利人官方媒体包，仅用于本站《机械迷城》编辑研究报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Original source and rights record](https://drive.google.com/file/d/1Z0fH1_csVhL5uxf6tlyqoXH8oEK1UaVk/view)
+
+### inbox-10bd86507981705e81ef5db0db588f88157af5a6.webp
+
+Amanita Design · Machinarium 官方媒体包 / scenes / Machinarium_ulicka.jpg · Amanita Design
+
+© Amanita Design，保留所有权利。来自权利人官方媒体包，仅用于本站《机械迷城》编辑研究报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Original source and rights record](https://drive.google.com/file/d/1SbWiR3Wd7qJQwd_2f0w3UBQZyrrW0BLn/view)
 
 ### inbox-1c33c0902eb3e9ad46ea12cb6f964147ce02a487.webp
 
+Wikimedia Commons · Floex 2015.jpg · Nikola.frollova
+
 © Nikola.frollova · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ 。仅缩放及 WebP 格式转换；本图沿用 CC BY-SA 4.0，不表示作者为本站背书。
 
-[Source and rights record](https://commons.wikimedia.org/wiki/File:Floex_2015.jpg)
+[Original source and rights record](https://commons.wikimedia.org/wiki/File:Floex_2015.jpg)
 
-The factory photograph is identified in its source record as a public-domain scan of a US public-domain original. The Floex portrait is by Nikola.frollova; its image remains under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) with resize/WebP conversion noted. Existing Monument Valley credits remain unchanged.
+### inbox-20dacd3229becd7b8fd02321240ebcafa2b4487b.webp
+
+Amanita Design · Machinarium 官方媒体包 / scenes / Machinarium_vytah.jpg · Amanita Design
+
+© Amanita Design，保留所有权利。来自权利人官方媒体包，仅用于本站《机械迷城》编辑研究报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Original source and rights record](https://drive.google.com/file/d/1dM4N0e29UwdvEo9jXBgGxQJMUdauLIKB/view)
+
+### inbox-e806a8fc1c0efb0f4389525456473d5601118f21.webp
+
+Amanita Design · Machinarium 官方媒体包 / scenes / Machinarium_herna.jpg · Amanita Design
+
+© Amanita Design，保留所有权利。来自权利人官方媒体包，仅用于本站《机械迷城》编辑研究报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Original source and rights record](https://drive.google.com/file/d/1kx5N-WysiwfAN9boZg5FtVJHhUBXTuAm/view)
+
+### Spotify soundtrack
+
+[Machinarium (Original Game Soundtrack) — Tomáš Dvořák / Floex](https://open.spotify.com/album/7BryuFkpsiLeQctgE88Yas), embedded through the official [Spotify embed mechanism](https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed). Music is not hosted by this site. Playback availability and duration depend on Spotify, region and account status.
