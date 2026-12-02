@@ -239,3 +239,13 @@ Four screenshots and two key-art variants are provided in the [developer’s off
 
 [Official source](https://www.maxinferno.com/press)
 
+
+## Agent A: A Puzzle in Disguise — My Game Archive Vol.03
+
+Five genuine images (one key visual and four game screenshots) from [Yak & Co’s official Agent A Press Kit](https://www.yakandco.com/agent-a-presskit), used for this website’s editorial review. © Yak & Co, all rights reserved. This is not an open license or permission for merchandising or social derivatives. Images were only resized and converted to WebP, not redrawn.
+
+- `inbox-e05c65d96bc9c6b244868a802aa12032c310e2e0.webp`: 官方主视觉。保留完整构图，未重绘。 [Original file](https://static.wixstatic.com/media/5a6b28_ccee4e75d5da4ba5895f8d034bb7f4b8~mv2.jpg).
+- `inbox-dfd42ef2ebee3f8f17297869602b4b13d6e2a582.webp`: 官方游戏截图：隐藏在海岸边的现代别墅。 [Original file](https://static.wixstatic.com/media/5a6b28_cf02fcf563f8498590ae39c8896775fc~mv2.jpg).
+- `inbox-38effed644b922654e53ca884074f5c5586c4f5c.webp`: 官方游戏截图：复古家具与几何空间构成的客厅。 [Original file](https://static.wixstatic.com/media/5a6b28_09f0527b826747509bd5c39c8effc176~mv2.jpg).
+- `inbox-7ed5927f28851faebcd631c1fb6d0a53de7b61f8.webp`: 官方游戏截图：激光、仪器与机关装置。截图不提供谜题解法。 [Original file](https://static.wixstatic.com/media/5a6b28_643a5ef89ec04703bbe69ab76a876dd1~mv2.jpg).
+- `inbox-7c13f1730051761cf7605bd8516fb93c1ddfe970.webp`: 官方游戏截图：可供观察与探索的室内空间。 [Original file](https://static.wixstatic.com/media/5a6b28_b7458b8676474d85bcfe72d17ad86be8~mv2.jpg).
