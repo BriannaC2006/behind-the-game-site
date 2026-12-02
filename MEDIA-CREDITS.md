@@ -198,3 +198,44 @@ Amanita Design · Machinarium 官方媒体包 / scenes / Machinarium_herna.jpg �
 ### Spotify soundtrack
 
 [Machinarium (Original Game Soundtrack) — Tomáš Dvořák / Floex](https://open.spotify.com/album/7BryuFkpsiLeQctgE88Yas), embedded through the official [Spotify embed mechanism](https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed). Music is not hosted by this site. Playback availability and duration depend on Spotify, region and account status.
+
+## A Little to the Left — My Game Archive Vol.01
+
+Four screenshots and two key-art variants are provided in the [developer’s official Press Kit](https://www.maxinferno.com/press). © Max Inferno Studio Inc. / Secret Mode Limited. These files are recorded for this website’s editorial review, not as an open license, merchandise permission or social-media derivatives grant. Only proportional resize and WebP conversion were performed; no AI redraws.
+
+### inbox-a3fc789b6b4c81c022a74aaa3423cfad1b7ab14c.webp
+
+© Max Inferno Studio Inc. / Secret Mode Limited，保留所有权利。官方媒体包素材，仅用于本站本篇游戏测评报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Official source](https://www.maxinferno.com/press)
+
+### inbox-a7505612ec99522600ed895d6f9c171c53fc0a29.webp
+
+© Max Inferno Studio Inc. / Secret Mode Limited，保留所有权利。官方媒体包素材，仅用于本站本篇游戏测评报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Official source](https://www.maxinferno.com/press)
+
+### inbox-d5e46d6e7b08571031960b3d2dd4e42e5faad2a6.webp
+
+© Max Inferno Studio Inc. / Secret Mode Limited，保留所有权利。官方媒体包素材，仅用于本站本篇游戏测评报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Official source](https://www.maxinferno.com/press)
+
+### inbox-d44716e75fbd35ada9d165a29c331fb6c5f21597.webp
+
+© Max Inferno Studio Inc. / Secret Mode Limited，保留所有权利。官方媒体包素材，仅用于本站本篇游戏测评报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Official source](https://www.maxinferno.com/press)
+
+### inbox-1eb9d67a860a9c9ab2e0583b78a26676d3956885.webp
+
+© Max Inferno Studio Inc. / Secret Mode Limited，保留所有权利。官方媒体包素材，仅用于本站本篇游戏测评报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Official source](https://www.maxinferno.com/press)
+
+### inbox-e9aeed0617bde9fdc3d5cc43c12758f435428695.webp
+
+© Max Inferno Studio Inc. / Secret Mode Limited，保留所有权利。官方媒体包素材，仅用于本站本篇游戏测评报道；非开放许可。仅等比缩放与 WebP 转换，未重绘。
+
+[Official source](https://www.maxinferno.com/press)
+
