@@ -4,7 +4,7 @@
 
 Website: https://briannac2006.github.io/behind-the-game-site/
 
-This repository contains the approved static export of the existing Behind the Game website. It preserves the site's established design, navigation and column layouts. The current release publishes two approved research articles: **《纪念碑谷背后的艺术世界》** (17 references) and **《机械迷城》背后的艺术世界：当机器拥有灵魂** (12 references). The Machinarium article includes six genuine game scenes from Amanita Design’s official press kit (including its game cover image), three retained artwork/photographic references and the official Spotify soundtrack embed. Game images are recorded for this article’s editorial coverage, not as an open license; the original article URL and all references are retained. Its original five references are preserved and supplemented by seven supporting sources. Previously withdrawn sample content has not been republished; columns with no published items display their existing empty states.
+This repository contains the approved static export of the existing Behind the Game website. It preserves the site's established design, navigation and column layouts. The current release publishes three approved articles: **《纪念碑谷背后的艺术世界》** (17 references) and **《机械迷城》背后的艺术世界：当机器拥有灵魂** (12 references), plus **《往左一点》测评 · My Game Archive Vol.01** (5 official sources). The Machinarium article includes six genuine game scenes from Amanita Design’s official press kit (including its game cover image), three retained artwork/photographic references and the official Spotify soundtrack embed. Game images are recorded for this article’s editorial coverage, not as an open license; the original article URL and all references are retained. Its original five references are preserved and supplemented by seven supporting sources. Previously withdrawn sample content has not been republished; columns with no published items display their existing empty states.
 
 The website includes Home, News, Features, Reviews, Media, Collections, article search, About and the full article reader. The authenticated CMS, unpublished drafts, editorial history, private research, accounts and databases remain local or in the separate private source repository.
 
@@ -19,3 +19,7 @@ See [MEDIA-CREDITS.md](MEDIA-CREDITS.md) and each image's on-page source and cop
 - Submit updates on separate branches through Pull Requests.
 - After review, manually run **Verify and publish approved static release**. Pushes do not automatically deploy.
 - Deploy only `site/`, never the source CMS checkout, its database or a private editorial archive.
+
+## My Game Archive Vol.01
+
+The approved A Little to the Left review preserves the author’s 8.5/10 overall and 3+ hour play record. Its reusable review template includes a short verdict, decision guide, four zoomable official screenshots, six assessment dimensions (unknown scores remain pending), and verified official/store links. No star conversion or current-price claim is inferred. The unknown Xiaohongshu original-post link is hidden. Other articles and navigation remain unchanged.

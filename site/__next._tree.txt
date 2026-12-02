@@ -1,4 +1,4 @@
 :HL["/behind-the-game-site/_next/static/css/d3e4af35a7ab7782.css","style"]
-:HL["/behind-the-game-site/_next/static/css/caf099172e47b962.css","style"]
+:HL["/behind-the-game-site/_next/static/css/ac33a6a3da9a0aa2.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"s65rdIPHjrKxBrcFWawqx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BplPbBWzV_oQC5SMWQWOs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
