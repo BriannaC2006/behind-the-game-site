@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"static/chunks/825-1a8f209f3ada760f.js"
-3:"static/chunks/app/layout-7f1a739b6d484f0e.js"
+3:"static/chunks/app/layout-d27d93435a880dd5.js"
 4:I[8025,["825","$2","177","$3"],"Header"]
 5:I[9630,[],""]
 6:I[1380,[],""]
@@ -9,11 +9,11 @@
 9:I[5587,["825","$2","604","$7","974","$8"],""]
 a:I[8025,["825","$2","177","$3"],"Footer"]
 e:I[671,[],"ClientPageRoot"]
-f:"static/chunks/648-9e016578c148c889.js"
-10:"static/chunks/943-15cd40119142c617.js"
-11:"static/chunks/376-6c7670288832bf2f.js"
-12:"static/chunks/app/media/page-dcb4e869dc07e45f.js"
-13:I[8274,["825","$2","604","$7","648","$f","943","$10","376","$11","49","$12"],"default"]
+f:"static/chunks/290-1a303cdd263b8b6b.js"
+10:"static/chunks/943-ace356498797afde.js"
+11:"static/chunks/376-e8bb06693e0b2929.js"
+12:"static/chunks/app/media/page-bc0135e3e3ec9808.js"
+13:I[8274,["825","$2","604","$7","290","$f","943","$10","376","$11","49","$12"],"default"]
 16:I[887,[],"OutletBoundary"]
 17:"$Sreact.suspense"
 19:"ViewportBoundary"
@@ -26,7 +26,7 @@ f:"static/chunks/648-9e016578c148c889.js"
 c:X
 d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Le",null,{"Component":"$13","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@14","$@15"]}}],null,["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":false,"v":null}}]]
 b:[["children",{"s":"media","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
-0:{"P":null,"c":["","media",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/behind-the-game-site/_next/static/css/d3e4af35a7ab7782.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/behind-the-game-site/_next/static/css/12ad1af7a10304d9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳转至正文"}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main","className":"page-shell empty-state not-found","children":[["$","span",null,{"className":"eyebrow accent","children":"404 / A PATH NOT FOUND"}],["$","h1",null,{"children":"这条路，还没有故事。"}],["$","p",null,{"children":"文章可能尚未发布，或地址已更改。"}],["$","$L9",null,{"className":"text-link","href":"/explore","children":["回到阅读室",["$","span",null,{"className":"link-rule"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$La",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":"$L1b"}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L1e"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"BLVIWzOFlI0-CAHi4tZO4"}
+0:{"P":null,"c":["","media",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/behind-the-game-site/_next/static/css/d3e4af35a7ab7782.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/behind-the-game-site/_next/static/css/12ad1af7a10304d9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳转至正文"}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main","className":"page-shell empty-state not-found","children":[["$","span",null,{"className":"eyebrow accent","children":"404 / A PATH NOT FOUND"}],["$","h1",null,{"children":"这条路，还没有故事。"}],["$","p",null,{"children":"文章可能尚未发布，或地址已更改。"}],["$","$L9",null,{"className":"text-link","href":"/explore","children":["回到阅读室",["$","span",null,{"className":"link-rule"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$La",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":"$L1b"}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L1e"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"DWzg205GAOXR4VQl2b7Mx"}
 c:C
 14:{}
 15:"$d:0:1:d:r:props:children:0:props:serverProvidedParams:params"
