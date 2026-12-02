@@ -2,8 +2,8 @@
   "version": 1,
   "siteUrl": "https://briannac2006.github.io/behind-the-game-site/",
   "basePath": "/behind-the-game-site",
-  "generatedAt": "2026-12-02T07:09:44.109Z",
-  "snapshotHash": "0bb7ffe65c0d341b2e947a9c9aff337aeadb9ceed299c562b36dc5dea1e1edca",
+  "generatedAt": "2026-12-02T07:15:55.741Z",
+  "snapshotHash": "9c8b0dd61d4c74f432c3e2b0996028ba7583f38961ee84234f6d91e27a8b061d",
   "contents": [
     {
       "id": "445dd0e1-1dcf-4c0f-8a56-cdc8c74faf98",
@@ -28,47 +28,47 @@
     },
     {
       "path": "404/index.html",
-      "sha256": "f1ee01e42144224860f6ffb230fef7834a16e79abec87dbb299159f4ed770737"
+      "sha256": "ad78d1b60d98b286f1736429f5bf8325c2e28bf0d0a0e739fd33ef90cc3f1fe1"
     },
     {
       "path": "404.html",
-      "sha256": "f1ee01e42144224860f6ffb230fef7834a16e79abec87dbb299159f4ed770737"
+      "sha256": "ad78d1b60d98b286f1736429f5bf8325c2e28bf0d0a0e739fd33ef90cc3f1fe1"
     },
     {
       "path": "__next.__PAGE__.txt",
-      "sha256": "592604023a7ba489b7affee8924308f71d43922621af292f7a6e39a934d5b3c1"
+      "sha256": "4c8b18a310e5e77c01331d36c1d2a088e2e336a533f74d73fcb2be90fbd04e5b"
     },
     {
       "path": "__next._full.txt",
-      "sha256": "21807c5044ef214f085c5889fc4a328629711c664d2df4af5531a542a2bb30fd"
+      "sha256": "640350020b7141818bdc68f6d1f56a9efdbe15cfdfd9fba821315ab947fb94fa"
     },
     {
       "path": "__next._tree.txt",
-      "sha256": "5a78ecd74fb738f5859a4899623ce2f02252b4afb09f66addfad4f6e25bfa5c8"
+      "sha256": "419e1f1fd426801943e17558bd751717506c8d68adee9f09f33d50091158f8dc"
     },
     {
-      "path": "_next/static/BLVIWzOFlI0-CAHi4tZO4/_buildManifest.js",
+      "path": "_next/static/DWzg205GAOXR4VQl2b7Mx/_buildManifest.js",
       "sha256": "8c5e4f1c2110fd620880fbeab5e383939075bef221478b5f6b40f17906005ac4"
     },
     {
-      "path": "_next/static/BLVIWzOFlI0-CAHi4tZO4/_ssgManifest.js",
+      "path": "_next/static/DWzg205GAOXR4VQl2b7Mx/_ssgManifest.js",
       "sha256": "d3608f4eaa7b91c579305df18ced8c8a0e80b7696c553c661c156ddd4ef05ace"
     },
     {
-      "path": "_next/static/chunks/376-6c7670288832bf2f.js",
-      "sha256": "60dc933319d40e26314d9ea6b9a61ffec78a758d73e70b5bf75d4fdd006df2c2"
+      "path": "_next/static/chunks/290-1a303cdd263b8b6b.js",
+      "sha256": "2ccfb0b5ebbc45f252ee9ef756db9d797f9362ad106f687bdc52a558a37eac4c"
+    },
+    {
+      "path": "_next/static/chunks/376-e8bb06693e0b2929.js",
+      "sha256": "dbc459380efa0a8a995f94c56b8fccee73e702615f9e169932a387cca614d89e"
     },
     {
       "path": "_next/static/chunks/604-59ef5dddfac1325a.js",
       "sha256": "8f03a4fdd4e5ee2fcd5c20f86223ef9fcf00a2f6b6f94fd848851878a209e9bb"
     },
     {
-      "path": "_next/static/chunks/648-9e016578c148c889.js",
-      "sha256": "fd5b707494efc6dcf9123c4d4e288cfa073254aacc4315be34d7ebd0f96d0c1c"
-    },
-    {
-      "path": "_next/static/chunks/669-0bc54b9746382ea0.js",
-      "sha256": "fe6b9c5aa171ecaca9d4aadc249abcc20acda92867fc85c47ee996282a11981e"
+      "path": "_next/static/chunks/686-d07ad1547c284e18.js",
+      "sha256": "2ecfebb0974957b961ae4db0e5e0219b2dfd6de6fcd08897c7b6409980ef445f"
     },
     {
       "path": "_next/static/chunks/825-1a8f209f3ada760f.js",
@@ -79,8 +79,8 @@
       "sha256": "28f17af7718cd844f1bd08b11f1f9da022564b92a8e1a5146df5c5eb7da73b52"
     },
     {
-      "path": "_next/static/chunks/943-15cd40119142c617.js",
-      "sha256": "386a9577d864f172c3bb5df704cac0d754666989b631253d7acf3d0567b99177"
+      "path": "_next/static/chunks/943-ace356498797afde.js",
+      "sha256": "8c8e0938e48a1a2c9cd00828ec5d645fc75b8be05bbbbfcd847ae84bc32ae39f"
     },
     {
       "path": "_next/static/chunks/968-e7d4716c7c4b0c07.js",
@@ -103,24 +103,24 @@
       "sha256": "2649570c288dc7aa3660bec259e7db22bb505b20818ed47725fb50c96176d8ad"
     },
     {
-      "path": "_next/static/chunks/app/explore/page-52a337a34f04de32.js",
-      "sha256": "cf27f0795f8d9170eabbb0b0d3013867525496aca3a99ca641ca35edb92f7856"
+      "path": "_next/static/chunks/app/explore/page-26eb0e51ce0d754c.js",
+      "sha256": "c69d7d2ac12be6313df760c04ac9ff49ddd57b3cb3f53028cd56239771e566f9"
     },
     {
-      "path": "_next/static/chunks/app/features/page-50c99acf467d7880.js",
-      "sha256": "26cdeb2b5ead0c79f508d09f4f154379ca5f66f3b1749338176ff23e6133a241"
+      "path": "_next/static/chunks/app/features/page-8bf2291fa9cda2ee.js",
+      "sha256": "229ee0fdced2cc0712ebb4de07b5101ed957684daebaa6e013ff77015e283fa9"
     },
     {
-      "path": "_next/static/chunks/app/layout-7f1a739b6d484f0e.js",
-      "sha256": "c31b986e66e9a19e03ac5b4143c41cd44f92cd0e9750f70054d84dcef5a78bfc"
+      "path": "_next/static/chunks/app/layout-d27d93435a880dd5.js",
+      "sha256": "eb79fb4aa8d40d2714efb389609d26edd3714f5831b146ab1672cafe8fcd4c33"
     },
     {
-      "path": "_next/static/chunks/app/media/page-dcb4e869dc07e45f.js",
-      "sha256": "a6060e66b249c0ab4915cecc1102678f558a19777335392d3ed4b0704ed76f50"
+      "path": "_next/static/chunks/app/media/page-bc0135e3e3ec9808.js",
+      "sha256": "db03186c24e4a85e1b5d2436c10b4d5c4aa703aa4a5154aaaf7bcabf1885aa2e"
     },
     {
-      "path": "_next/static/chunks/app/news/page-a9471bc0b859ba30.js",
-      "sha256": "76147e44cb37aa2a51ebced7a8769bad7159e1416a675701daed123463a9117f"
+      "path": "_next/static/chunks/app/news/page-e42683d925dd9425.js",
+      "sha256": "f47e310066cc9c2f13c4b088ddc590d856fcfc8fb37903999e195eb1c013f2a0"
     },
     {
       "path": "_next/static/chunks/app/not-found-decd320a8e7fbbf3.js",
@@ -131,12 +131,12 @@
       "sha256": "2649570c288dc7aa3660bec259e7db22bb505b20818ed47725fb50c96176d8ad"
     },
     {
-      "path": "_next/static/chunks/app/read/[slug]/page-ff79a90c5a4f75b8.js",
-      "sha256": "eb1369580852dfae674e8e879f189c27f074a1c8dafc73ef6169fa06da8b6eaa"
+      "path": "_next/static/chunks/app/read/[slug]/page-393e785f9ccdacac.js",
+      "sha256": "469aba8f7c248727beb22bf3450e3835dd99331695322d13ccb153d69609ff3b"
     },
     {
-      "path": "_next/static/chunks/app/reviews/page-7c84e02bb85cc19d.js",
-      "sha256": "af751bfd2647400375d8710b4092be9e28642bbc77c6a00da4dd7fd7d70938d7"
+      "path": "_next/static/chunks/app/reviews/page-2d798c339286363a.js",
+      "sha256": "7984c496f28e7bf2d3468f67f73736071a2b3bac50290ff4dbe4dc1bc77e4d06"
     },
     {
       "path": "_next/static/chunks/framework-0a600d55d21e2cc3.js",
@@ -184,103 +184,103 @@
     },
     {
       "path": "_not-found/__next._full.txt",
-      "sha256": "7067c06bc9afec4c832942d9da9c1d0db5ac3f420fbcaeed00198de82f2f399f"
+      "sha256": "68db438af926643f9a2f64fa504bb8be13eb83de175f012480eafa2d80d5bc98"
     },
     {
       "path": "_not-found/__next._not-found.__PAGE__.txt",
-      "sha256": "3899ccf4daa88c81e2ba0f2439a32411d13e150e60d005038e6e308b116cc3ce"
+      "sha256": "5616f548e215b5ca52463b4f6077b6bccdc8b3136476c6ce8709d0453f8c2995"
     },
     {
       "path": "_not-found/__next._tree.txt",
-      "sha256": "4fb838d083e1b565899e1daf28e917263da83b21b97b06bf4d208973699ce4ce"
+      "sha256": "07bff5fcbf7faa2bd42333e722a35088fdde151bca051ab1ab722398f8e8671a"
     },
     {
       "path": "_not-found/index.html",
-      "sha256": "f1ee01e42144224860f6ffb230fef7834a16e79abec87dbb299159f4ed770737"
+      "sha256": "ad78d1b60d98b286f1736429f5bf8325c2e28bf0d0a0e739fd33ef90cc3f1fe1"
     },
     {
       "path": "_not-found/index.txt",
-      "sha256": "7067c06bc9afec4c832942d9da9c1d0db5ac3f420fbcaeed00198de82f2f399f"
+      "sha256": "68db438af926643f9a2f64fa504bb8be13eb83de175f012480eafa2d80d5bc98"
     },
     {
       "path": "about/__next._full.txt",
-      "sha256": "7b8715009d102713a84720cb5f38a84005caa597ee5cb0687efc514acf6d92b5"
+      "sha256": "b4444fe974b1eb1b2ac4e039c86f04df7284ba6879507194688d2ddc0eef4ef7"
     },
     {
       "path": "about/__next._tree.txt",
-      "sha256": "82b6c4a8c5bf5973d0d069048cf09e1c102b888174df272032c5d7ee5a92c53f"
+      "sha256": "2351fe44bee04cec83d2851eb956dfe0dc280a435678277a3bfb8e44bc3e7486"
     },
     {
       "path": "about/__next.about.__PAGE__.txt",
-      "sha256": "5a52edbcb8a7d57843d4c24204c4e0c730519c7ce35e92d7535803ee3c846789"
+      "sha256": "6be32f42c11b6ce5dec3b427884d202310399ec19d036a67a22d76b963d0082d"
     },
     {
       "path": "about/index.html",
-      "sha256": "61487d7b8aad9d4d70a61a466ff162be67b04ab80dad3d5637265e07a8e23f68"
+      "sha256": "3ccd79294d0bb072bbaa2355a0f2dee32fee7b7d4ba29f0a6b81085d7c4e6ff5"
     },
     {
       "path": "about/index.txt",
-      "sha256": "7b8715009d102713a84720cb5f38a84005caa597ee5cb0687efc514acf6d92b5"
+      "sha256": "b4444fe974b1eb1b2ac4e039c86f04df7284ba6879507194688d2ddc0eef4ef7"
     },
     {
       "path": "collections/__next._full.txt",
-      "sha256": "02de148b62fdb4d69f021720fe827ee81c66a7637ba4f3f2ba8b6947df95322b"
+      "sha256": "9b5131d272b25325ee40f9672bfccf420e7b8684a3f6c94de1cd991221e46a08"
     },
     {
       "path": "collections/__next._tree.txt",
-      "sha256": "3b4b627e5e7cfd0c60ed74103b9e8ae2e3208035ff4f88f727c29e293d304dbf"
+      "sha256": "b7b995e427cfb5294b45e02eb90da99dac728ebac4606616018767d17c80cfbd"
     },
     {
       "path": "collections/__next.collections.__PAGE__.txt",
-      "sha256": "63ded8ce4386211f58014d4dc6851ddca86dc7074118b47f8bed781b92757868"
+      "sha256": "7d41d8ea7fc6ca190c3ae31e75144d04f7f3ee451866de20706376ad0117fe70"
     },
     {
       "path": "collections/index.html",
-      "sha256": "37856fbb053b0141296fb34bb4b42e0d605f4354410080457ca548b5db590360"
+      "sha256": "e799668842a9423a52e2b7c108b00fcd4741bbd9b55b5e596d37098bb78b2174"
     },
     {
       "path": "collections/index.txt",
-      "sha256": "02de148b62fdb4d69f021720fe827ee81c66a7637ba4f3f2ba8b6947df95322b"
+      "sha256": "9b5131d272b25325ee40f9672bfccf420e7b8684a3f6c94de1cd991221e46a08"
     },
     {
       "path": "explore/__next._full.txt",
-      "sha256": "35781e8eef728853475e2af15d81bc70c7e6f38a1761553039c7f93a330bbd07"
+      "sha256": "ed228809b22423f1a96f649a1b2d5a9827962877f0a37200dfde8e1fe1018b9f"
     },
     {
       "path": "explore/__next._tree.txt",
-      "sha256": "cd72357e6c4eac5c405c9bc92de3272eca2efd05f38b9be456e9ef3246a7606e"
+      "sha256": "f9861ce1a5a6dbe5ba10f4912e07535a0f410a095ced1291fdd691c26b1f1d0d"
     },
     {
       "path": "explore/__next.explore.__PAGE__.txt",
-      "sha256": "9e9f3b8d8abc38877ad932eb094afd1f98f0b5d4c34274fe68ea2f2e62e908d9"
+      "sha256": "84be6f83c4cdcf12e227324dbc96ef5245880431125162440b1405516209bc23"
     },
     {
       "path": "explore/index.html",
-      "sha256": "10eb25a7aaaf0c196183216a15e9b2ccf4a55ad63f2a202a8787c2a617af1afc"
+      "sha256": "cbf5bb205769e36a3725cb9fa2ad66a34d38788f937f220703d8ce2cd8049016"
     },
     {
       "path": "explore/index.txt",
-      "sha256": "35781e8eef728853475e2af15d81bc70c7e6f38a1761553039c7f93a330bbd07"
+      "sha256": "ed228809b22423f1a96f649a1b2d5a9827962877f0a37200dfde8e1fe1018b9f"
     },
     {
       "path": "features/__next._full.txt",
-      "sha256": "ac26e96250f055caef17d008f9a61cfd3a4afde55a5baaaa19504737003687a3"
+      "sha256": "32a0e346b15157b751944db8e1e429b4f96890130b2e91fd4d3fa6aab28fecf3"
     },
     {
       "path": "features/__next._tree.txt",
-      "sha256": "e48160cef629c67c7ab4a811c79102000116f8519d9bba0891d236757ebe589c"
+      "sha256": "001719fdab93cc471e8756c11f8dc235d0492a91a1ca5fdc8aa999757c761123"
     },
     {
       "path": "features/__next.features.__PAGE__.txt",
-      "sha256": "94d3bdc6b8daefd170696eabdca8b2d0e0de6d988ca950873b65a7251eb8fba9"
+      "sha256": "3b54dc4d2005b67317135fa5d24ed67b3874b38bbe8a3ec2338883ba3baf310c"
     },
     {
       "path": "features/index.html",
-      "sha256": "67fd5fddfb34d0ca95b4fee0d679c4744584f9f230eda4cfc516ddcfc29fdcef"
+      "sha256": "ee9d6443e6f69e84fd4040289dac6d9e5dd99e0d9e7b0feca1ee03a0999fb248"
     },
     {
       "path": "features/index.txt",
-      "sha256": "ac26e96250f055caef17d008f9a61cfd3a4afde55a5baaaa19504737003687a3"
+      "sha256": "32a0e346b15157b751944db8e1e429b4f96890130b2e91fd4d3fa6aab28fecf3"
     },
     {
       "path": "icon.svg",
@@ -288,131 +288,131 @@
     },
     {
       "path": "index.html",
-      "sha256": "366c2c4f6f08978582e6125cdf23f6e7026b83873707dd433890442e23519477"
+      "sha256": "e5aef95b5b09066ba6b6cfa6dcdfc1eccc88d0d51c49abbff914ee0416ee25a7"
     },
     {
       "path": "index.txt",
-      "sha256": "21807c5044ef214f085c5889fc4a328629711c664d2df4af5531a542a2bb30fd"
+      "sha256": "640350020b7141818bdc68f6d1f56a9efdbe15cfdfd9fba821315ab947fb94fa"
     },
     {
       "path": "media/__next._full.txt",
-      "sha256": "e138fc57774a84865322e64fe4ca533fe52ff8276954bef437975778e57e565e"
+      "sha256": "9a8f2d226f3ad0b591baad2a8ebc6c89221814b769120a21d9b11a9bb3caa1f1"
     },
     {
       "path": "media/__next._tree.txt",
-      "sha256": "d6f743088bb872eeea3b23c8989036c71b5c275e20b3ee8d3ed82402c0f056bc"
+      "sha256": "d9fd47dcbe7de127ae498f9f3d7dede34433fe20813a60059845f685af3fc327"
     },
     {
       "path": "media/__next.media.__PAGE__.txt",
-      "sha256": "619a7f5fb80319cb47559bd46d689e9885108dbbde8fb0a2bc04744356e23f2e"
+      "sha256": "07943f896ed2408ba40794dd0843d3274bf1db8b56b22827a122ff41356d012e"
     },
     {
       "path": "media/index.html",
-      "sha256": "c07a25227ee17510835797c5a19c6034ed6900d2656a211773ee5988c53c2537"
+      "sha256": "fdf18dd5bb0aa9d1dd73339c2cfff0e50cd0871af7763bf167315aba64702e07"
     },
     {
       "path": "media/index.txt",
-      "sha256": "e138fc57774a84865322e64fe4ca533fe52ff8276954bef437975778e57e565e"
+      "sha256": "9a8f2d226f3ad0b591baad2a8ebc6c89221814b769120a21d9b11a9bb3caa1f1"
     },
     {
       "path": "news/__next._full.txt",
-      "sha256": "8efd6dc55746f09527222593aae02031bb66a68a1cb92d80774e891b45853bf8"
+      "sha256": "8af9749ee44cd1d289e6f83ccdc071146c784ee2b793fbbbf8f29ae9489929f8"
     },
     {
       "path": "news/__next._tree.txt",
-      "sha256": "b4ac931c6017453faa1eaa6e326668e464a501e6e64a594fd61e6b3b3102bd75"
+      "sha256": "af6aebce3bf15ff6f5f56d2927b5288b1fc45950d17352b338a4726e0c9a14c3"
     },
     {
       "path": "news/__next.news.__PAGE__.txt",
-      "sha256": "76dfb6ec0ddff0b13f821d54ea0a1182b33fb00d74cc3c1e8ec57bff9c0ad742"
+      "sha256": "40a8edd882c34e010243ce000f04daedd0c7c1e5d0246bbeeb7650d33d12efde"
     },
     {
       "path": "news/index.html",
-      "sha256": "191e804557bcabecbb40d6d100cb396503e5e68c6b7273a29fda990111bb11ff"
+      "sha256": "1d7fd2c8ae15983ae76308d1c9bad7fbf636d89d242427d0a846ecb893018879"
     },
     {
       "path": "news/index.txt",
-      "sha256": "8efd6dc55746f09527222593aae02031bb66a68a1cb92d80774e891b45853bf8"
+      "sha256": "8af9749ee44cd1d289e6f83ccdc071146c784ee2b793fbbbf8f29ae9489929f8"
     },
     {
       "path": "read/a-little-to-the-left-review/__next._full.txt",
-      "sha256": "77b785c0490fec1ed5d37e08983f8ba668a77d12aa3eeb55d81394a881211197"
+      "sha256": "5f7eb227563883df65db1471850bd674cc7a309ccb43a330bb4cdb6a8a3580bb"
     },
     {
       "path": "read/a-little-to-the-left-review/__next._tree.txt",
-      "sha256": "972fde5a7c6b84368e250110d011f49a8c4d1b51838a3d60b1641cfa21b27488"
+      "sha256": "e4fb0781509732444fc35e92454dd8f69ad1d36bbe6dfa59b6124b82d828e8cf"
     },
     {
       "path": "read/a-little-to-the-left-review/__next.read.$d$slug.__PAGE__.txt",
-      "sha256": "a1ac8121a9a9ff8ff933b67673ca4a98668996c4509a1f3dff31c2ec669e29be"
+      "sha256": "2386fe8ff64df7483d0ed235136a0521740604f76f2b18fe6ce7ad45072a81ee"
     },
     {
       "path": "read/a-little-to-the-left-review/index.html",
-      "sha256": "2a96346bfd5a9d4292782a5e202ac57ec365a5753c90f33b2ddacb762387549b"
+      "sha256": "f5d532dedaf97e4d8f58ca0b92d2ae4a26957292559532db2ab1fa359c992c70"
     },
     {
       "path": "read/a-little-to-the-left-review/index.txt",
-      "sha256": "77b785c0490fec1ed5d37e08983f8ba668a77d12aa3eeb55d81394a881211197"
+      "sha256": "5f7eb227563883df65db1471850bd674cc7a309ccb43a330bb4cdb6a8a3580bb"
     },
     {
       "path": "read/machinarium-art-world/__next._full.txt",
-      "sha256": "73a261956d3c3132dc65371779f0b1149a0a5e88d0806f21f9e0dd1e5418ab19"
+      "sha256": "f79c90675744de18e88ce37b4d6d37102bba8c1987dc0e70c6e1fa6cec28adb3"
     },
     {
       "path": "read/machinarium-art-world/__next._tree.txt",
-      "sha256": "62bbf6db96f09699a4269900a9dba6645a788b3f922c7b15cad05e81863d4e47"
+      "sha256": "95ea298c58fd8440ff01e38cdad784fd3b5ca5bf5bb512e5da38a6ddc7a5a29e"
     },
     {
       "path": "read/machinarium-art-world/__next.read.$d$slug.__PAGE__.txt",
-      "sha256": "4736bfe927e81c18b23c2e5d5c3074ccfe79e746c23454594b6a0d873270fb68"
+      "sha256": "f580d3743624ea1214280058dc9ad4e8f0deb46ba745f0e05a6c7bf0949a7299"
     },
     {
       "path": "read/machinarium-art-world/index.html",
-      "sha256": "32d0583db09857d49a20c5f7faf25e91c6f34f769739fb6e03de9014a6f4d19c"
+      "sha256": "8046027be78f0c538b62f31aa97c7b8c90916f139a3194e41855bb3da51be577"
     },
     {
       "path": "read/machinarium-art-world/index.txt",
-      "sha256": "73a261956d3c3132dc65371779f0b1149a0a5e88d0806f21f9e0dd1e5418ab19"
+      "sha256": "f79c90675744de18e88ce37b4d6d37102bba8c1987dc0e70c6e1fa6cec28adb3"
     },
     {
       "path": "read/monument-valley-art-world-vol-01/__next._full.txt",
-      "sha256": "825e88e49c27d6ce5de66f09a1ebabdc11dfd8a41f4b8a62f5b42f18403b2682"
+      "sha256": "829fa281260c582c7be1df89327d09abf69a7dee3b0e01f25cf5303290340824"
     },
     {
       "path": "read/monument-valley-art-world-vol-01/__next._tree.txt",
-      "sha256": "c574eff9a76a107c0615ff391e082792500f2648a4a8bb574e58c1239a1ff076"
+      "sha256": "9f8e11bb551325a4db66e6f250cb2ddb9cd7c101a56e526cbf4addf0ccc2c6e9"
     },
     {
       "path": "read/monument-valley-art-world-vol-01/__next.read.$d$slug.__PAGE__.txt",
-      "sha256": "60e4c01addaa78f509f358fdd512df884b3686666d4404da8ef162f17f13a03e"
+      "sha256": "865236e124c6ebcb70f5bae6d6a9e953657b14e638c50ca2153d40f1b813856b"
     },
     {
       "path": "read/monument-valley-art-world-vol-01/index.html",
-      "sha256": "ab4e991c0814235eb0d715e454d0521b235efe0dd7ec4a55332ce34a4ad9630f"
+      "sha256": "1e725f3ce5d85ccd681fa5b6b30667659978eeddf89325e8c9f7b7b2cdb22e86"
     },
     {
       "path": "read/monument-valley-art-world-vol-01/index.txt",
-      "sha256": "825e88e49c27d6ce5de66f09a1ebabdc11dfd8a41f4b8a62f5b42f18403b2682"
+      "sha256": "829fa281260c582c7be1df89327d09abf69a7dee3b0e01f25cf5303290340824"
     },
     {
       "path": "reviews/__next._full.txt",
-      "sha256": "91bd28c5e1f2aeb2ede55650acfbffa120971e2bea55c3d331e2a31d50c678e1"
+      "sha256": "6939adbf7007e81aa0011665341a3c069fdfa57d0c702bafc659ab6445592bcd"
     },
     {
       "path": "reviews/__next._tree.txt",
-      "sha256": "e163e0b3e1dc8680d8838cbbccd290b68fd72c026daefc42df3b1ef7b05fcfc6"
+      "sha256": "19c897c6272eb166e46166cc096a2169f5b4482519ed86bf064ff2674a13f9d6"
     },
     {
       "path": "reviews/__next.reviews.__PAGE__.txt",
-      "sha256": "0acb297f153a0b2261f9b139c9673647e5dfcf7ff7cb2be3f166b701af1553a2"
+      "sha256": "b65699353e60330298126744457922a83282ccf330cd1eb4f9e7a36dd95647f3"
     },
     {
       "path": "reviews/index.html",
-      "sha256": "55441d88082894a43b2a105efe07c2ccf854eb2e72aaac1ba4712b9f9d57f178"
+      "sha256": "82beba04bfc25c6a31da7209e5fd94288347784d0b5221bae622e0d8cc9970ca"
     },
     {
       "path": "reviews/index.txt",
-      "sha256": "91bd28c5e1f2aeb2ede55650acfbffa120971e2bea55c3d331e2a31d50c678e1"
+      "sha256": "6939adbf7007e81aa0011665341a3c069fdfa57d0c702bafc659ab6445592bcd"
     },
     {
       "path": "robots.txt",
