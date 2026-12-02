@@ -22,4 +22,6 @@ See [MEDIA-CREDITS.md](MEDIA-CREDITS.md) and each image's on-page source and cop
 
 ## My Game Archive Vol.01
 
-The approved A Little to the Left review preserves the author’s 8.5/10 overall and 3+ hour play record. Its reusable review template includes a short verdict, decision guide, four zoomable official screenshots, six assessment dimensions (unknown scores remain pending), and verified official/store links. No star conversion or current-price claim is inferred. The unknown Xiaohongshu original-post link is hidden. Other articles and navigation remain unchanged.
+The approved A Little to the Left review uses a 3+ hour play record and a 8.3/10 equal-weight average of the five rated dimensions. Its reusable review template includes a short verdict, decision guide, four zoomable official screenshots, a six-axis radar in the cover information panel (Art 9, Music 8, Story N/A, Gameplay 8, Creativity 9, Difficulty design 7.5; N/A excluded from the average), and verified official/store links. No star conversion or current-price claim is inferred. The unknown Xiaohongshu original-post link is hidden. Other articles and navigation remain unchanged.
+
+The original scoring-record disclosure is removed from the public reader. Dimension comments remain editable; the CMS recalculates the average when a score changes. The review remains Vol.01 at its existing URL.

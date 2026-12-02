@@ -1,5 +1,5 @@
 :HL["/behind-the-game-site/_next/static/css/d3e4af35a7ab7782.css","style"]
-:HL["/behind-the-game-site/_next/static/css/ac33a6a3da9a0aa2.css","style"]
+:HL["/behind-the-game-site/_next/static/css/836af005c1043eb2.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"collections","h":96,"c":"$Q2"}]]
-0:{"b":"BplPbBWzV_oQC5SMWQWOs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ZANIb8JOEJEmmZdMD6okx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
