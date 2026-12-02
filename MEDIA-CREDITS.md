@@ -249,3 +249,9 @@ Five genuine images (one key visual and four game screenshots) from [Yak & Co’
 - `inbox-38effed644b922654e53ca884074f5c5586c4f5c.webp`: 官方游戏截图：复古家具与几何空间构成的客厅。 [Original file](https://static.wixstatic.com/media/5a6b28_09f0527b826747509bd5c39c8effc176~mv2.jpg).
 - `inbox-7ed5927f28851faebcd631c1fb6d0a53de7b61f8.webp`: 官方游戏截图：激光、仪器与机关装置。截图不提供谜题解法。 [Original file](https://static.wixstatic.com/media/5a6b28_643a5ef89ec04703bbe69ab76a876dd1~mv2.jpg).
 - `inbox-7c13f1730051761cf7605bd8516fb93c1ddfe970.webp`: 官方游戏截图：可供观察与探索的室内空间。 [Original file](https://static.wixstatic.com/media/5a6b28_b7458b8676474d85bcfe72d17ad86be8~mv2.jpg).
+
+### Agent A — official portrait cover
+
+`inbox-8b80b9b15161e80c34923ca1178b4e2b9688ff68.webp`: © Yak & Co，保留所有权利。Steam 官方发布的竖版宣传主视觉，用于本站本篇游戏测评的编辑展示；非开放许可。仅等比缩放与 WebP 转换，未重绘或裁切。
+
+[Official Steam source](https://store.steampowered.com/app/801480/Agent_A_A_puzzle_in_disguise/); [original portrait file](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/801480/library_600x900.jpg); [developer press imagery and attribution](https://www.yakandco.com/agent-a-presskit). This is the Steam-distributed portrait variant, not the landscape file from the press kit. Used only for this site’s editorial review; no open license or separate written permission is claimed.
