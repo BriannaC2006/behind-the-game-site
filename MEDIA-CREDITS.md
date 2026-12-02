@@ -256,9 +256,9 @@ Five genuine images (one key visual and four game screenshots) from [Yak & Co’
 
 [Official Steam source](https://store.steampowered.com/app/801480/Agent_A_A_puzzle_in_disguise/); [original portrait file](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/801480/library_600x900.jpg); [developer press imagery and attribution](https://www.yakandco.com/agent-a-presskit). This is the Steam-distributed portrait variant, not the landscape file from the press kit. Used only for this site’s editorial review; no open license or separate written permission is claimed.
 
-## Issue #33 — The Silent Age, FRAMED and Monument Valley
+## The Silent Age, FRAMED and Monument Valley
 
-These are explicitly labelled editorial recommendations based on official materials. Personal play records, scores and social posts were not recovered or invented. FRAMED imagery below is from the original game’s press kit, not FRAMED 2. The collection price is labelled as a collection price.
+These are explicitly labelled editorial recommendations based on official materials. These entries do not claim personal playthroughs or personal ratings. FRAMED imagery below is from the original game’s press kit, not FRAMED 2. The collection price is labelled as a collection price.
 
 - `inbox-2c098981b53a33f1eeb2668d905565f94a318ce4.webp`: © ustwo games，保留所有权利。仅用于 Behind the Game 本篇游戏介绍与编辑推荐，非开放许可；仅等比缩放与 WebP 转换，未重绘或裁切。 [Source](https://store.steampowered.com/app/1927720/?cc=us&l=english) · [Original](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/library_600x900.jpg) · [Editorial-use evidence](https://www.monumentvalleygame.com/presskit/mv1.zip).
 - `inbox-7cbb7b2beba3614e0bc09f3b746669af44f9b491.webp`: © Loveshack Entertainment，保留所有权利。仅用于 Behind the Game 本篇游戏介绍与编辑推荐，非开放许可；仅等比缩放与 WebP 转换，未重绘或裁切。 [Source](https://framed-game.com/presskit/sheet.php?p=framed) · [Original](https://framed-game.com/presskit/framed/images/icon.png) · [Editorial-use evidence](https://framed-game.com/presskit/framed/images/logo.zip).
