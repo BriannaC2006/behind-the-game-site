@@ -272,3 +272,133 @@ These are explicitly labelled editorial recommendations based on official materi
 - `vol01-mv1-01.webp`: © ustwo games · 官方媒体包，本站编辑报道使用；非开放许可。 [Source](https://www.monumentvalleygame.com/) · [Original](https://www.monumentvalleygame.com/presskit/mv1.zip) · [Editorial-use evidence](https://www.monumentvalleygame.com/presskit/mv1.zip).
 - `vol01-mv1-03.webp`: © ustwo games · 官方媒体包，本站编辑报道使用；非开放许可。 [Source](https://www.monumentvalleygame.com/) · [Original](https://www.monumentvalleygame.com/presskit/mv1.zip) · [Editorial-use evidence](https://www.monumentvalleygame.com/presskit/mv1.zip).
 - `vol01-mv1-04.webp`: © ustwo games · 官方媒体包，本站编辑报道使用；非开放许可。 [Source](https://www.monumentvalleygame.com/) · [Original](https://www.monumentvalleygame.com/presskit/mv1.zip) · [Editorial-use evidence](https://www.monumentvalleygame.com/presskit/mv1.zip).
+
+## FRAMED interactive narrative feature · 2026-12-04
+
+Article: [如果改变漫画的阅读顺序，就能改变故事结局？](https://briannac2006.github.io/behind-the-game-site/read/framed-interactive-narrative-design/)
+
+Five genuine original-game press images (one cover and four gameplay screenshots, reused where discussed) and five author-supplied original analysis diagrams. The diagrams and the compiled storyboard demonstration are editorial explanations, not game screenshots or original levels. Diagram SVG originals remain in the private editorial archive; public images are proportional WebP exports.
+
+### framed-narrative-cover.webp
+
+《FRAMED》（2014）原作官方主视觉，非合集或续作封面。
+
+© Loveshack Entertainment，保留所有权利。官方媒体包图片，仅用于 Behind the Game 本篇《FRAMED》交互叙事与分镜设计的编辑报道；非开放许可。仅等比缩放与 WebP 转换，未重绘、未裁切。
+
+Source: [Loveshack Entertainment · FRAMED 原作官方媒体包](https://framed-game.com/presskit/sheet.php?p=framed)
+
+Original: https://framed-game.com/presskit/framed/images/Screen%201%20iPad%20Retina%20NON%20ENG.png
+
+Usage basis: press-editorial · https://framed-game.com/presskit/framed/images/images.zip
+
+### framed-narrative-order.webp
+
+原作官方截图：画格可以交换，人物的行动由新的分镜顺序连接。
+
+© Loveshack Entertainment，保留所有权利。官方媒体包图片，仅用于 Behind the Game 本篇《FRAMED》交互叙事与分镜设计的编辑报道；非开放许可。仅等比缩放与 WebP 转换，未重绘、未裁切。
+
+Source: [Loveshack Entertainment · FRAMED 原作官方媒体包](https://framed-game.com/presskit/sheet.php?p=framed)
+
+Original: https://framed-game.com/presskit/framed/images/Screen%202%20iPhone%206%2B.png
+
+Usage basis: press-editorial · https://framed-game.com/presskit/framed/images/images.zip
+
+### framed-narrative-architecture.webp
+
+原作官方截图：楼梯、门与人物在不同画格中形成可读取的路线。
+
+© Loveshack Entertainment，保留所有权利。官方媒体包图片，仅用于 Behind the Game 本篇《FRAMED》交互叙事与分镜设计的编辑报道；非开放许可。仅等比缩放与 WebP 转换，未重绘、未裁切。
+
+Source: [Loveshack Entertainment · FRAMED 原作官方媒体包](https://framed-game.com/presskit/sheet.php?p=framed)
+
+Original: https://framed-game.com/presskit/framed/images/Screen%203%20iPhone%206%2B.png
+
+Usage basis: press-editorial · https://framed-game.com/presskit/framed/images/images.zip
+
+### framed-narrative-state.webp
+
+原作官方截图：门、朝向和跨格的动作构成推理线索。
+
+© Loveshack Entertainment，保留所有权利。官方媒体包图片，仅用于 Behind the Game 本篇《FRAMED》交互叙事与分镜设计的编辑报道；非开放许可。仅等比缩放与 WebP 转换，未重绘、未裁切。
+
+Source: [Loveshack Entertainment · FRAMED 原作官方媒体包](https://framed-game.com/presskit/sheet.php?p=framed)
+
+Original: https://framed-game.com/presskit/framed/images/Screen%204%20iPhone%206%2B.png
+
+Usage basis: press-editorial · https://framed-game.com/presskit/framed/images/images.zip
+
+### framed-narrative-noir.webp
+
+原作官方截图：追逐、剪影和明暗鲜明的房间，让动作保持清晰可辨。
+
+© Loveshack Entertainment，保留所有权利。官方媒体包图片，仅用于 Behind the Game 本篇《FRAMED》交互叙事与分镜设计的编辑报道；非开放许可。仅等比缩放与 WebP 转换，未重绘、未裁切。
+
+Source: [Loveshack Entertainment · FRAMED 原作官方媒体包](https://framed-game.com/presskit/sheet.php?p=framed)
+
+Original: https://framed-game.com/presskit/framed/images/Screen%205%20iPhone%206%2B.png
+
+Usage basis: press-editorial · https://framed-game.com/presskit/framed/images/images.zip
+
+### framed-narrative-diagram-closure.webp
+
+格间空白与闭合：原稿原创分析图。
+
+© Behind the Game。原稿随附原创分析图；仅等比导出为 WebP，SVG 原稿保存在私有编辑存档。非官方游戏截图、非开发者原图。
+
+Source: [Behind the Game · 原稿随附原创分析图](https://briannac2006.github.io/behind-the-game-site/read/framed-interactive-narrative-design/#framed-section-2)
+
+Original: https://briannac2006.github.io/behind-the-game-site/uploads/framed-narrative-diagram-closure.webp
+
+Usage basis: owned
+
+### framed-narrative-diagram-state.webp
+
+因果状态转换：原稿原创分析图，用于解释本文模型，非开发者内部实现说明。
+
+© Behind the Game。原稿随附原创分析图；仅等比导出为 WebP，SVG 原稿保存在私有编辑存档。非官方游戏截图、非开发者原图。
+
+Source: [Behind the Game · 原稿随附原创分析图](https://briannac2006.github.io/behind-the-game-site/read/framed-interactive-narrative-design/#framed-section-3)
+
+Original: https://briannac2006.github.io/behind-the-game-site/uploads/framed-narrative-diagram-state.webp
+
+Usage basis: owned
+
+### framed-narrative-diagram-permutations.webp
+
+理论排列数 n!：原稿原创分析图；假设所有分镜均可自由交换，并非实际关卡解法数量。
+
+© Behind the Game。原稿随附原创分析图；仅等比导出为 WebP，SVG 原稿保存在私有编辑存档。非官方游戏截图、非开发者原图。
+
+Source: [Behind the Game · 原稿随附原创分析图](https://briannac2006.github.io/behind-the-game-site/read/framed-interactive-narrative-design/#framed-section-3)
+
+Original: https://briannac2006.github.io/behind-the-game-site/uploads/framed-narrative-diagram-permutations.webp
+
+Usage basis: owned
+
+### framed-narrative-diagram-palette.webp
+
+原稿原创示意色板，非官方色值或从游戏原图取样的测量结果。
+
+© Behind the Game。原稿随附原创分析图；仅等比导出为 WebP，SVG 原稿保存在私有编辑存档。非官方游戏截图、非开发者原图。
+
+Source: [Behind the Game · 原稿随附原创分析图](https://briannac2006.github.io/behind-the-game-site/read/framed-interactive-narrative-design/#framed-section-4)
+
+Original: https://briannac2006.github.io/behind-the-game-site/uploads/framed-narrative-diagram-palette.webp
+
+Usage basis: owned
+
+### framed-narrative-diagram-editing.webp
+
+电影剪辑与交互剪辑：原稿原创分析图，属于本文的跨媒介比较。
+
+© Behind the Game。原稿随附原创分析图；仅等比导出为 WebP，SVG 原稿保存在私有编辑存档。非官方游戏截图、非开发者原图。
+
+Source: [Behind the Game · 原稿随附原创分析图](https://briannac2006.github.io/behind-the-game-site/read/framed-interactive-narrative-design/#framed-section-5)
+
+Original: https://briannac2006.github.io/behind-the-game-site/uploads/framed-narrative-diagram-editing.webp
+
+Usage basis: owned
+
+### Official soundtrack embed
+
+[Framed (Original Soundtrack), Adrian Moore](https://open.spotify.com/album/6lIYwZFQpwTjNHiOCibtK0) · ℗ 2016 Loveshack Entertainment Pty. Official Spotify oEmbed verified; preview playback tested. Audio remains hosted by Spotify; no audio files are redistributed. Playback is subject to platform, account and regional availability.
