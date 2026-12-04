@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"static/chunks/825-1a8f209f3ada760f.js"
-3:"static/chunks/app/layout-0fbe2fcbbe42751a.js"
+3:"static/chunks/app/layout-29036b5c445ab647.js"
 4:I[8025,["825","$2","177","$3"],"Header"]
 5:I[9630,[],""]
 6:I[1380,[],""]
@@ -10,9 +10,9 @@
 a:I[8025,["825","$2","177","$3"],"Footer"]
 11:"static/chunks/290-1a303cdd263b8b6b.js"
 12:"static/chunks/943-5e1c8b7516216b4a.js"
-13:"static/chunks/500-b3d65c202d491719.js"
-14:"static/chunks/app/explore/page-79c04df8bdc08857.js"
-15:I[8574,["825","$2","604","$7","290","$11","943","$12","500","$13","314","$14"],"default"]
+13:"static/chunks/367-45a15d12d1fd7d6b.js"
+14:"static/chunks/app/explore/page-21b7415dc278a21b.js"
+15:I[8574,["825","$2","604","$7","290","$11","943","$12","367","$13","314","$14"],"default"]
 16:I[887,[],"OutletBoundary"]
 17:"$Sreact.suspense"
 1a:"ViewportBoundary"
@@ -21,14 +21,14 @@ a:I[8025,["825","$2","177","$3"],"Footer"]
 1d:I[887,[],"$1c"]
 1e:I[214,[],"IconMark"]
 :HL["/behind-the-game-site/_next/static/css/d3e4af35a7ab7782.css","style"]
-:HL["/behind-the-game-site/_next/static/css/136c91defcd4efa2.css","style"]
+:HL["/behind-the-game-site/_next/static/css/d58cf03841948a18.css","style"]
 :HL["/behind-the-game-site/_next/static/css/c9e19a317300dfa8.css","style"]
 c:X
 f:X
 f:C
 10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L15",null,{}],null,["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$c"}}]]
 d:[["children",{"s":"explore","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/behind-the-game-site/_next/static/css/d3e4af35a7ab7782.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/behind-the-game-site/_next/static/css/136c91defcd4efa2.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/behind-the-game-site/_next/static/css/c9e19a317300dfa8.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳转至正文"}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"id":"main","className":"page-shell empty-state not-found","children":[["$","span",null,{"className":"eyebrow accent","children":"404 / A PATH NOT FOUND"}],["$","h1",null,{"children":"这条路，还没有故事。"}],["$","p",null,{"children":"文章可能尚未发布，或地址已更改。"}],["$","$L9",null,{"className":"text-link","href":"/explore","children":["回到阅读室",["$","span",null,{"className":"link-rule"}]]}]]}],[]]}],["$","$La",null,{}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"搜索与全部内容 — Behind the Game"}],["$","meta","1",{"name":"description","content":"以独立游戏为媒介，探索艺术、设计与文化的独立数字杂志。"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"property":"og:title","content":"Behind the Game"}],["$","meta","4",{"property":"og:description","content":"游戏之外，还有故事。"}],["$","meta","5",{"property":"og:locale","content":"zh_CN"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Behind the Game"}],["$","meta","9",{"name":"twitter:description","content":"游戏之外，还有故事。"}],["$","link","10",{"rel":"icon","href":"/behind-the-game-site/icon.svg?871f0e2f2f663891","type":"image/svg+xml","sizes":"any"}],["$","$L1e","11",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$c"}},"a":"$@20","u":"$@21","b":"8PXoxIb_d7wQNHDbVrFuU"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/behind-the-game-site/_next/static/css/d3e4af35a7ab7782.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/behind-the-game-site/_next/static/css/d58cf03841948a18.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/behind-the-game-site/_next/static/css/c9e19a317300dfa8.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳转至正文"}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"id":"main","className":"page-shell empty-state not-found","children":[["$","span",null,{"className":"eyebrow accent","children":"404 / A PATH NOT FOUND"}],["$","h1",null,{"children":"这条路，还没有故事。"}],["$","p",null,{"children":"文章可能尚未发布，或地址已更改。"}],["$","$L9",null,{"className":"text-link","href":"/explore","children":["回到阅读室",["$","span",null,{"className":"link-rule"}]]}]]}],[]]}],["$","$La",null,{}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"搜索与全部内容 — Behind the Game"}],["$","meta","1",{"name":"description","content":"以独立游戏为媒介，探索艺术、设计与文化的独立数字杂志。"}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"property":"og:title","content":"Behind the Game"}],["$","meta","4",{"property":"og:description","content":"游戏之外，还有故事。"}],["$","meta","5",{"property":"og:locale","content":"zh_CN"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Behind the Game"}],["$","meta","9",{"name":"twitter:description","content":"游戏之外，还有故事。"}],["$","link","10",{"rel":"icon","href":"/behind-the-game-site/icon.svg?871f0e2f2f663891","type":"image/svg+xml","sizes":"any"}],["$","$L1e","11",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$c"}},"a":"$@20","u":"$@21","b":"O0M_kkzxhvpOi_mdjWKAm"}
 18:null
 c:300
 21:true
