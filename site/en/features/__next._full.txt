@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"static/chunks/825-1a8f209f3ada760f.js"
+3:"static/chunks/app/layout-82d537d35c38900a.js"
+4:I[8375,["825","$2","177","$3"],"Header"]
+5:I[9630,[],""]
+6:I[1380,[],""]
+7:"static/chunks/604-7e5ade33a337abf2.js"
+8:"static/chunks/app/page-b30d416d71f02dc7.js"
+9:I[5587,["825","$2","604","$7","974","$8"],""]
+a:I[8375,["825","$2","177","$3"],"Footer"]
+e:"static/chunks/290-4071a026c6371d4b.js"
+f:"static/chunks/943-0cd517ddba5e9d9b.js"
+10:"static/chunks/193-bac2ce2f7df6dc91.js"
+11:"static/chunks/app/features/page-96028ae4a4a4b35d.js"
+12:I[8574,["825","$2","604","$7","290","$e","943","$f","193","$10","944","$11"],"default"]
+13:I[887,[],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[887,[],"$16"]
+19:"MetadataBoundary"
+1a:I[887,[],"$19"]
+1c:I[5718,[],"default",1]
+:HL["/behind-the-game-site/en/_next/static/css/d3e4af35a7ab7782.css","style"]
+:HL["/behind-the-game-site/en/_next/static/css/d58cf03841948a18.css","style"]
+:HL["/behind-the-game-site/en/_next/static/css/8ba9c9ea9e816c58.css","style"]
+c:X
+d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"section":"Features"}],null,["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+b:[["children",{"s":"features","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","features",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/behind-the-game-site/en/_next/static/css/d3e4af35a7ab7782.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/behind-the-game-site/en/_next/static/css/d58cf03841948a18.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/behind-the-game-site/en/_next/static/css/8ba9c9ea9e816c58.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"Skip to content"}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main","className":"page-shell empty-state not-found","children":[["$","span",null,{"className":"eyebrow accent","children":"404 / A PATH NOT FOUND"}],["$","h1",null,{"children":"No Story Here Yet"}],["$","p",null,{"children":"The article may not be published yet, or its address may have changed."}],["$","$L9",null,{"className":"text-link","href":"/explore","children":["Back to the Magazine",["$","span",null,{"className":"link-rule"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$La",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"auu-UNm2TnpJ_GGRQDtZ5"}
+c:C
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1d:I[214,[],"IconMark"]
+15:null
+1b:[["$","title","0",{"children":"Features — Behind the Game"}],["$","meta","1",{"name":"description","content":"An independent digital magazine exploring art, design and culture through indie games."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://briannac2006.github.io/behind-the-game-site/en/features/"}],["$","link","4",{"rel":"alternate","hrefLang":"zh-CN","href":"https://briannac2006.github.io/behind-the-game-site/features/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://briannac2006.github.io/behind-the-game-site/en/features/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://briannac2006.github.io/behind-the-game-site/features/"}],["$","meta","7",{"property":"og:title","content":"Behind the Game"}],["$","meta","8",{"property":"og:description","content":"Beyond the game, there are stories."}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Behind the Game"}],["$","meta","13",{"name":"twitter:description","content":"Beyond the game, there are stories."}],["$","link","14",{"rel":"icon","href":"/behind-the-game-site/en/icon.svg?871f0e2f2f663891","type":"image/svg+xml","sizes":"any"}],["$","$L1d","15",{}]]

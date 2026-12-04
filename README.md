@@ -29,3 +29,9 @@ The original scoring-record disclosure is removed from the public reader. Dimens
 ## FRAMED · Interactive narrative and panel design
 
 The approved feature [When Comic Panels Become Playable](https://briannac2006.github.io/behind-the-game-site/read/framed-interactive-narrative-design/) preserves all seven chapters and five original analysis diagrams from the supplied manuscript. It adds genuine original-game press images, seven checked references, a Spotify official soundtrack embed and a playable original storyboard demonstration with pointer drag, click-to-swap, keyboard access, playback, causal feedback and reset. The content is formally published in the private local CMS, exported through its existing approval allowlist, and linked to the existing FRAMED review without editing that review.
+
+## Chinese and English editions
+
+The magazine is available in [Chinese](https://briannac2006.github.io/behind-the-game-site/) and [English](https://briannac2006.github.io/behind-the-game-site/en/). All eight approved articles have reviewed English editions, including their captions, references and review information. The header language switch keeps the current page, article section and supported filters. Both editions use the established magazine design and the same article identifiers, sources and numerical ratings.
+
+English revisions are stored and reviewed in the private local CMS, then exported as approved snapshots. The publication bundle contains both editions, their canonical/hreflang metadata and SHA-256 file allowlist. Unreviewed translation previews are rejected by the publication verifier. No translation drafts, CMS database, credentials or editorial review history are included here.

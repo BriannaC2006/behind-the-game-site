@@ -1,0 +1,5 @@
+:HL["/behind-the-game-site/en/_next/static/css/d3e4af35a7ab7782.css","style"]
+:HL["/behind-the-game-site/en/_next/static/css/d58cf03841948a18.css","style"]
+:HL["/behind-the-game-site/en/_next/static/css/8ba9c9ea9e816c58.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"auu-UNm2TnpJ_GGRQDtZ5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

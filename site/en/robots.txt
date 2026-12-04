@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://briannac2006.github.io/behind-the-game-site/en/sitemap.xml

@@ -2,8 +2,10 @@ import { readdir, readFile, lstat } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-export async function verifySite(root) {
+export async function verifySite(root, { allowPreview = false } = {}) {
   const release = JSON.parse(await readFile(path.join(root, 'release.json'), 'utf8'));
+  if (release.preview && !allowPreview)
+    throw Error('Unreviewed translation preview cannot be published');
   if (release.version !== 1 || !Array.isArray(release.files))
     throw Error('Invalid release manifest');
   const allowed = new Map(release.files.map((f) => [f.path, f.sha256]));
@@ -49,6 +51,12 @@ export async function verifySite(root) {
   for (const c of release.contents)
     if (!found.includes('read/' + c.slug + '/index.html'))
       throw Error('Missing article: ' + c.slug);
+  for (const edition of release.editions || []) {
+    if (!['', 'en/'].includes(edition.prefix)) throw Error('Unsupported edition path');
+    for (const c of edition.contents)
+      if (!found.includes(edition.prefix + 'read/' + c.slug + '/index.html'))
+        throw Error('Missing translated article: ' + c.slug);
+  }
   return { files: found.length, contents: release.contents.length };
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url))
