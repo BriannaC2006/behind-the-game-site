@@ -402,3 +402,17 @@ Usage basis: owned
 ### Official soundtrack embed
 
 [Framed (Original Soundtrack), Adrian Moore](https://open.spotify.com/album/6lIYwZFQpwTjNHiOCibtK0) · ℗ 2016 Loveshack Entertainment Pty. Official Spotify oEmbed verified; preview playback tested. Audio remains hosted by Spotify; no audio files are redistributed. Playback is subject to platform, account and regional availability.
+
+## English edition · localized analytical diagrams
+
+The English edition reuses the existing game screenshots, artwork and photographs with their original credits and permitted uses. These 48 image files are byte-identical across the two language asset paths. The original licenses and article-specific editorial scopes above continue to apply; an English caption does not grant any additional reuse rights.
+
+The following five first-party FRAMED analytical diagrams have English labels adapted from the original manuscript diagrams. Their geometry, numerical data and illustrative color values are retained. Copyright © Behind the Game. They are original editorial diagrams, not official game screenshots or developer artwork. The English palette remains illustrative, not an official or measured game palette.
+
+| Diagram | English image | Original Chinese image | Use |
+| --- | --- | --- | --- |
+| The gutter and closure | [English diagram](https://briannac2006.github.io/behind-the-game-site/en/media/framed-diagram-closure-en.webp) | [Original diagram](https://briannac2006.github.io/behind-the-game-site/uploads/framed-narrative-diagram-closure.webp) | First-party editorial artwork; English labels adapted. |
+| Cause-and-effect states | [English diagram](https://briannac2006.github.io/behind-the-game-site/en/media/framed-diagram-state-en.webp) | [Original diagram](https://briannac2006.github.io/behind-the-game-site/uploads/framed-narrative-diagram-state.webp) | First-party editorial artwork; English labels adapted. |
+| Theoretical permutations | [English diagram](https://briannac2006.github.io/behind-the-game-site/en/media/framed-diagram-permutations-en.webp) | [Original diagram](https://briannac2006.github.io/behind-the-game-site/uploads/framed-narrative-diagram-permutations.webp) | First-party editorial artwork; English labels adapted. |
+| Illustrative palette | [English diagram](https://briannac2006.github.io/behind-the-game-site/en/media/framed-diagram-palette-en.webp) | [Original diagram](https://briannac2006.github.io/behind-the-game-site/uploads/framed-narrative-diagram-palette.webp) | First-party editorial artwork; English labels adapted. |
+| Film and interactive editing | [English diagram](https://briannac2006.github.io/behind-the-game-site/en/media/framed-diagram-editing-en.webp) | [Original diagram](https://briannac2006.github.io/behind-the-game-site/uploads/framed-narrative-diagram-editing.webp) | First-party editorial artwork; English labels adapted. |
