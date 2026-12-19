@@ -3,9 +3,24 @@
   "locale": "zh",
   "siteUrl": "https://briannac2006.github.io/behind-the-game-site/",
   "basePath": "/behind-the-game-site",
-  "generatedAt": "2026-12-04T21:38:31.940Z",
-  "snapshotHash": "42bcfe240d865b5935d0002ee925bba7ed7356ec92dbc38495031856bf57607d",
+  "generatedAt": "2026-12-19T05:40:13.258Z",
+  "snapshotHash": "2fdbabf1ec454f772238de646591414fed4875fd119127f943c0f61bda915edb",
   "contents": [
+    {
+      "id": "unheard-review",
+      "slug": "unheard-review",
+      "title": "疑案追声：同一分钟，隔壁发生了什么？"
+    },
+    {
+      "id": "machinarium-review",
+      "slug": "machinarium-review",
+      "title": "机械迷城：伸长一点，够到这座城"
+    },
+    {
+      "id": "gorogoa-review",
+      "slug": "gorogoa-review",
+      "title": "画中世界：四格画面，能拼出多大的世界？"
+    },
     {
       "id": "7dca572f-2cd3-422a-84c7-1f8bc7502916",
       "slug": "framed-interactive-narrative-design",
@@ -106,7 +121,7 @@
     },
     {
       "path": "_next/static/chunks/943-c9ecbf40cf77b12e.js",
-      "sha256": "023db365bec25a9a0860b707f2bfaa26b7dc0b39e299f8e9aeafc1a9431883db"
+      "sha256": "2fdbabf1ec454f772238de646591414fed4875fd119127f943c0f61bda915edb"
     },
     {
       "path": "_next/static/chunks/968-e7d4716c7c4b0c07.js",
@@ -330,7 +345,7 @@
     },
     {
       "path": "en/_next/static/chunks/943-0cd517ddba5e9d9b.js",
-      "sha256": "da3cdf0250ccfb24487033c757d2212402fafc015e39c6d7c7b659f5f03578ce"
+      "sha256": "7944163c965a9ba1ec8a0f4e8c6014b8016e84f686756ab4c302f5a30e07c574"
     },
     {
       "path": "en/_next/static/chunks/968-dba3301abad1071f.js",
@@ -1479,14 +1494,61 @@
     {
       "path": "uploads/vol01-r2-mv3-wheat.webp",
       "sha256": "c31e8d22d788d96c51c178835bdc1da1f94f2debf8b422be29e40e9b8a7a3006"
+    },
+    {
+      "path": "uploads/gorogoa-review.svg",
+      "sha256": "f3bb6e0f457c928b28a44089c0cc6bac913b569e9e964502d3efd4b3b9e29c41"
+    },
+    {
+      "path": "uploads/unheard-review.svg",
+      "sha256": "05d6c6fd7aab8d4668a7a8a266e795f50594e0329a808087990a75d497fa7d2e"
+    },
+    {
+      "path": "read/gorogoa-review/index.html",
+      "sha256": "26ae0bb5d7988b5b3237377c85970440b98f2d7e2154b75f560d52eac1df975d"
+    },
+    {
+      "path": "read/machinarium-review/index.html",
+      "sha256": "a7223058eb091a06def6bcf3bcf1596fdb7809e0cf81f74559cdd084127aae82"
+    },
+    {
+      "path": "read/unheard-review/index.html",
+      "sha256": "4bbbb1a3ca14b8f5e7bc60c656069231a8c02472f53702e972c6f674d93105bb"
+    },
+    {
+      "path": "en/read/gorogoa-review/index.html",
+      "sha256": "db791bafc705db9b928b4483d6c364d1eb1bc63a1674c592d7458ab7d1bc6515"
+    },
+    {
+      "path": "en/read/machinarium-review/index.html",
+      "sha256": "636df0e70b2c7dbc3c24503e480fc0aee33248b8b478c9f075a8e7ec54c2a959"
+    },
+    {
+      "path": "en/read/unheard-review/index.html",
+      "sha256": "b8dbbce970793ed4b5af8dee3df202518c569ebedd7aebe3b6fce89da2121b85"
     }
   ],
   "editions": [
     {
       "locale": "zh-CN",
       "prefix": "",
-      "snapshotHash": "42bcfe240d865b5935d0002ee925bba7ed7356ec92dbc38495031856bf57607d",
+      "snapshotHash": "2fdbabf1ec454f772238de646591414fed4875fd119127f943c0f61bda915edb",
       "contents": [
+        {
+          "id": "unheard-review",
+          "slug": "unheard-review",
+          "title": "疑案追声：同一分钟，隔壁发生了什么？"
+        },
+        {
+          "id": "machinarium-review",
+          "slug": "machinarium-review",
+          "title": "机械迷城：伸长一点，够到这座城"
+        },
+        {
+          "id": "gorogoa-review",
+          "slug": "gorogoa-review",
+          "title": "画中世界：四格画面，能拼出多大的世界？"
+        },
         {
           "id": "7dca572f-2cd3-422a-84c7-1f8bc7502916",
           "slug": "framed-interactive-narrative-design",
@@ -1532,8 +1594,23 @@
     {
       "locale": "en",
       "prefix": "en/",
-      "snapshotHash": "a2f11d0f1ad354cc5142735952dc4f680e60a5c38e1ab77da630fb2baaed551a",
+      "snapshotHash": "7944163c965a9ba1ec8a0f4e8c6014b8016e84f686756ab4c302f5a30e07c574",
       "contents": [
+        {
+          "id": "unheard-review",
+          "slug": "unheard-review",
+          "title": "Unheard — What happened next door in the very same minute?"
+        },
+        {
+          "id": "machinarium-review",
+          "slug": "machinarium-review",
+          "title": "Machinarium — A city measured in arm’s lengths"
+        },
+        {
+          "id": "gorogoa-review",
+          "slug": "gorogoa-review",
+          "title": "Gorogoa — How much world fits in four panels?"
+        },
         {
           "id": "7dca572f-2cd3-422a-84c7-1f8bc7502916",
           "slug": "framed-interactive-narrative-design",
