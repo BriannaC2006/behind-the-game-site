@@ -1526,6 +1526,14 @@
     {
       "path": "en/read/unheard-review/index.html",
       "sha256": "b8dbbce970793ed4b5af8dee3df202518c569ebedd7aebe3b6fce89da2121b85"
+    },
+    {
+      "path": "en/uploads/gorogoa-review.svg",
+      "sha256": "f3bb6e0f457c928b28a44089c0cc6bac913b569e9e964502d3efd4b3b9e29c41"
+    },
+    {
+      "path": "en/uploads/unheard-review.svg",
+      "sha256": "05d6c6fd7aab8d4668a7a8a266e795f50594e0329a808087990a75d497fa7d2e"
     }
   ],
   "editions": [
