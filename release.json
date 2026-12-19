@@ -3,8 +3,8 @@
   "locale": "zh",
   "siteUrl": "https://briannac2006.github.io/behind-the-game-site/",
   "basePath": "/behind-the-game-site",
-  "generatedAt": "2026-12-19T05:40:13.258Z",
-  "snapshotHash": "2fdbabf1ec454f772238de646591414fed4875fd119127f943c0f61bda915edb",
+  "generatedAt": "2026-12-19T05:54:48.869Z",
+  "snapshotHash": "c7742457534c4d3e28c5e537b47d4abff2c56a795d556808f99875bc22b8c748",
   "contents": [
     {
       "id": "unheard-review",
@@ -121,7 +121,7 @@
     },
     {
       "path": "_next/static/chunks/943-c9ecbf40cf77b12e.js",
-      "sha256": "2fdbabf1ec454f772238de646591414fed4875fd119127f943c0f61bda915edb"
+      "sha256": "c7742457534c4d3e28c5e537b47d4abff2c56a795d556808f99875bc22b8c748"
     },
     {
       "path": "_next/static/chunks/968-e7d4716c7c4b0c07.js",
@@ -345,7 +345,7 @@
     },
     {
       "path": "en/_next/static/chunks/943-0cd517ddba5e9d9b.js",
-      "sha256": "7944163c965a9ba1ec8a0f4e8c6014b8016e84f686756ab4c302f5a30e07c574"
+      "sha256": "94a9684fbd0f25ecb0af0ae1d29d71e743dd6c2b2d4ec195d47398ae2be7b0ae"
     },
     {
       "path": "en/_next/static/chunks/968-dba3301abad1071f.js",
@@ -1505,27 +1505,27 @@
     },
     {
       "path": "read/gorogoa-review/index.html",
-      "sha256": "26ae0bb5d7988b5b3237377c85970440b98f2d7e2154b75f560d52eac1df975d"
+      "sha256": "89a41de20b0cc1a9f2fb35beefd994b326ae668089cc1002b017bdfebe9756a8"
     },
     {
       "path": "read/machinarium-review/index.html",
-      "sha256": "a7223058eb091a06def6bcf3bcf1596fdb7809e0cf81f74559cdd084127aae82"
+      "sha256": "f2fe945bdbe1b88f1f472dc515154327b823a34bc11a62d9d4089bc4b295aa10"
     },
     {
       "path": "read/unheard-review/index.html",
-      "sha256": "4bbbb1a3ca14b8f5e7bc60c656069231a8c02472f53702e972c6f674d93105bb"
+      "sha256": "26bcab60ab363d5cba66315e6f90c32cdeaed381212675e95511970b35327138"
     },
     {
       "path": "en/read/gorogoa-review/index.html",
-      "sha256": "db791bafc705db9b928b4483d6c364d1eb1bc63a1674c592d7458ab7d1bc6515"
+      "sha256": "ca58c44f4bbdb7037fede1535c0b4ed98f63cf413c1599dc3c54c539e91fc676"
     },
     {
       "path": "en/read/machinarium-review/index.html",
-      "sha256": "636df0e70b2c7dbc3c24503e480fc0aee33248b8b478c9f075a8e7ec54c2a959"
+      "sha256": "1be5a78392fccc870d2d363cfd42a178ec741fece2e9e7ef0653a43c97ad0e8b"
     },
     {
       "path": "en/read/unheard-review/index.html",
-      "sha256": "b8dbbce970793ed4b5af8dee3df202518c569ebedd7aebe3b6fce89da2121b85"
+      "sha256": "5bdefaebe31704b450f3ea6626a58bd05fc37e7cb3e7a55630b5412b4d7af4f6"
     },
     {
       "path": "en/uploads/gorogoa-review.svg",
@@ -1534,13 +1534,205 @@
     {
       "path": "en/uploads/unheard-review.svg",
       "sha256": "05d6c6fd7aab8d4668a7a8a266e795f50594e0329a808087990a75d497fa7d2e"
+    },
+    {
+      "path": "read/unheard-review/index.txt",
+      "sha256": "a69cd0db20834af8acb3b203d0010a6fd86c4ef36e0fbb6be20bb453e1802f43"
+    },
+    {
+      "path": "read/unheard-review/__next._full.txt",
+      "sha256": "a69cd0db20834af8acb3b203d0010a6fd86c4ef36e0fbb6be20bb453e1802f43"
+    },
+    {
+      "path": "read/unheard-review/__next._tree.txt",
+      "sha256": "f56d109ec041c10380aee09af7907847cb36750fe70052e3272a617fc26e7ab2"
+    },
+    {
+      "path": "read/unheard-review/__next.read.$d$slug.__PAGE__.txt",
+      "sha256": "6d2de0549679716f8e22d688bc4532cb64c8484b8c6f7101bc01c7085cb882e7"
+    },
+    {
+      "path": "read/machinarium-review/index.txt",
+      "sha256": "f4d6f44c6cb28a854d8f3ac4165c54ab6c578ef5a85cd007dfbd66713a10f213"
+    },
+    {
+      "path": "read/machinarium-review/__next._full.txt",
+      "sha256": "f4d6f44c6cb28a854d8f3ac4165c54ab6c578ef5a85cd007dfbd66713a10f213"
+    },
+    {
+      "path": "read/machinarium-review/__next._tree.txt",
+      "sha256": "53208effc32df97cfa955ce59c2faa8d809dcd862deee0645ed48b12ff5d0c68"
+    },
+    {
+      "path": "read/machinarium-review/__next.read.$d$slug.__PAGE__.txt",
+      "sha256": "221124d35c3cbe9e9fe5c9245315c33a6f7f7bf154ccd73a110b31ba32a1a0a4"
+    },
+    {
+      "path": "read/gorogoa-review/index.txt",
+      "sha256": "6650c2cdc56c53e6c6ac2a0a23e97b8059e3c2bee4754dcdf2322dd2a487a4f5"
+    },
+    {
+      "path": "read/gorogoa-review/__next._full.txt",
+      "sha256": "6650c2cdc56c53e6c6ac2a0a23e97b8059e3c2bee4754dcdf2322dd2a487a4f5"
+    },
+    {
+      "path": "read/gorogoa-review/__next._tree.txt",
+      "sha256": "403497283c0a867b7f93fef7e9ad6bc1c0d9477612067a1dcf86a80193053d68"
+    },
+    {
+      "path": "read/gorogoa-review/__next.read.$d$slug.__PAGE__.txt",
+      "sha256": "500b5a5c4cbb2df6bebfe88585da61d55a1adff2941d8a4a49e4af574ea62501"
+    },
+    {
+      "path": "en/read/unheard-review/index.txt",
+      "sha256": "5f8758084880be1eae4e3a8a8ea82b5f449483ce7f94f1c5ac247a0e4f435fad"
+    },
+    {
+      "path": "en/read/unheard-review/__next._full.txt",
+      "sha256": "5f8758084880be1eae4e3a8a8ea82b5f449483ce7f94f1c5ac247a0e4f435fad"
+    },
+    {
+      "path": "en/read/unheard-review/__next._tree.txt",
+      "sha256": "70cdeb10d282f4947b4effadaacb2b9e6451143a47038d6df9f35ea83613d988"
+    },
+    {
+      "path": "en/read/unheard-review/__next.read.$d$slug.__PAGE__.txt",
+      "sha256": "3639d0789c2cd769964bb72cd6054275d8e9347912db332302c1f591d6dc26e9"
+    },
+    {
+      "path": "en/read/machinarium-review/index.txt",
+      "sha256": "126710f75398ac594ef148e89635fdad5a1164f526e63c8a5daf2dfb004fa627"
+    },
+    {
+      "path": "en/read/machinarium-review/__next._full.txt",
+      "sha256": "126710f75398ac594ef148e89635fdad5a1164f526e63c8a5daf2dfb004fa627"
+    },
+    {
+      "path": "en/read/machinarium-review/__next._tree.txt",
+      "sha256": "246536fecb31b2d45120cdfa55ab3a20bc4355983cae692a74c1d1fa9f1643d5"
+    },
+    {
+      "path": "en/read/machinarium-review/__next.read.$d$slug.__PAGE__.txt",
+      "sha256": "75573af8bae1a9ca49324f4b13e4146e173d22edb38ef2013214238d0f93ff7b"
+    },
+    {
+      "path": "en/read/gorogoa-review/index.txt",
+      "sha256": "95b91443bedaa07e345d123475cb2258a13731bf0f628d5acde9d049401b74e8"
+    },
+    {
+      "path": "en/read/gorogoa-review/__next._full.txt",
+      "sha256": "95b91443bedaa07e345d123475cb2258a13731bf0f628d5acde9d049401b74e8"
+    },
+    {
+      "path": "en/read/gorogoa-review/__next._tree.txt",
+      "sha256": "5745cb784512c2ac06dd050d08bd3ea91458d2cfd60535332328c330ccaa19fb"
+    },
+    {
+      "path": "en/read/gorogoa-review/__next.read.$d$slug.__PAGE__.txt",
+      "sha256": "3034b742c31c2b4593744fdb3ca4049168829e8287b329f4ea5a2cf9ba4ef41f"
+    },
+    {
+      "path": "uploads/942970-0.jpg",
+      "sha256": "1f95e69042c198a438199a40b142a816b19985bdf3c450e55f6475e00ced9b58"
+    },
+    {
+      "path": "uploads/942970-2.jpg",
+      "sha256": "3be35650836dfd9ff46b90b37cb83fe8d79cbc516224831df6ea5c403c592cda"
+    },
+    {
+      "path": "uploads/942970-6.jpg",
+      "sha256": "054cee5c6de147cf8a83e62ae0347b1632793851b730dcfa065d4b4a9916da63"
+    },
+    {
+      "path": "uploads/942970-5.jpg",
+      "sha256": "92987e6342cdd6a4a808aa9127b2eb7f7a966bc84d9768724480c650d93f459e"
+    },
+    {
+      "path": "uploads/40700-0.jpg",
+      "sha256": "a287f111ad98a51d0da6854084879c636c009b652df520873b9ff7367279f1aa"
+    },
+    {
+      "path": "uploads/40700-1.jpg",
+      "sha256": "ff02df83f047ce15c409805e34c4babc9929fbeb3e5512ba1e5b6a74584ab7d3"
+    },
+    {
+      "path": "uploads/40700-3.jpg",
+      "sha256": "720512d99cd8b1a63be0bfc16488554488a2e22264d40bd6db55523d1c7966d6"
+    },
+    {
+      "path": "uploads/40700-4.jpg",
+      "sha256": "eca25ecbc817865fe798fec71e00c590bb69c207b2eec169e559d7d57e2b61d0"
+    },
+    {
+      "path": "uploads/557600-0.jpg",
+      "sha256": "da53ee1460906746823192b947d8bd4877984257cc33ff4f4858ec34ba8dbead"
+    },
+    {
+      "path": "uploads/557600-3.jpg",
+      "sha256": "6269d59aaf1a8e9b0aeffbc02eda40d48d9df5ce870e176769360573b2015520"
+    },
+    {
+      "path": "uploads/557600-2.jpg",
+      "sha256": "4ff8e45f7ef5ae65f3d49823d6d7b7b046462aaa91e3aad9a43db48a989a05e7"
+    },
+    {
+      "path": "uploads/557600-4.jpg",
+      "sha256": "bd93aad2f8d52a60a419a4d380b5487829cf392811c48287a502497491b33913"
+    },
+    {
+      "path": "en/uploads/942970-0.jpg",
+      "sha256": "1f95e69042c198a438199a40b142a816b19985bdf3c450e55f6475e00ced9b58"
+    },
+    {
+      "path": "en/uploads/942970-2.jpg",
+      "sha256": "3be35650836dfd9ff46b90b37cb83fe8d79cbc516224831df6ea5c403c592cda"
+    },
+    {
+      "path": "en/uploads/942970-6.jpg",
+      "sha256": "054cee5c6de147cf8a83e62ae0347b1632793851b730dcfa065d4b4a9916da63"
+    },
+    {
+      "path": "en/uploads/942970-5.jpg",
+      "sha256": "92987e6342cdd6a4a808aa9127b2eb7f7a966bc84d9768724480c650d93f459e"
+    },
+    {
+      "path": "en/uploads/40700-0.jpg",
+      "sha256": "a287f111ad98a51d0da6854084879c636c009b652df520873b9ff7367279f1aa"
+    },
+    {
+      "path": "en/uploads/40700-1.jpg",
+      "sha256": "ff02df83f047ce15c409805e34c4babc9929fbeb3e5512ba1e5b6a74584ab7d3"
+    },
+    {
+      "path": "en/uploads/40700-3.jpg",
+      "sha256": "720512d99cd8b1a63be0bfc16488554488a2e22264d40bd6db55523d1c7966d6"
+    },
+    {
+      "path": "en/uploads/40700-4.jpg",
+      "sha256": "eca25ecbc817865fe798fec71e00c590bb69c207b2eec169e559d7d57e2b61d0"
+    },
+    {
+      "path": "en/uploads/557600-0.jpg",
+      "sha256": "da53ee1460906746823192b947d8bd4877984257cc33ff4f4858ec34ba8dbead"
+    },
+    {
+      "path": "en/uploads/557600-3.jpg",
+      "sha256": "6269d59aaf1a8e9b0aeffbc02eda40d48d9df5ce870e176769360573b2015520"
+    },
+    {
+      "path": "en/uploads/557600-2.jpg",
+      "sha256": "4ff8e45f7ef5ae65f3d49823d6d7b7b046462aaa91e3aad9a43db48a989a05e7"
+    },
+    {
+      "path": "en/uploads/557600-4.jpg",
+      "sha256": "bd93aad2f8d52a60a419a4d380b5487829cf392811c48287a502497491b33913"
     }
   ],
   "editions": [
     {
       "locale": "zh-CN",
       "prefix": "",
-      "snapshotHash": "2fdbabf1ec454f772238de646591414fed4875fd119127f943c0f61bda915edb",
+      "snapshotHash": "c7742457534c4d3e28c5e537b47d4abff2c56a795d556808f99875bc22b8c748",
       "contents": [
         {
           "id": "unheard-review",
@@ -1602,7 +1794,7 @@
     {
       "locale": "en",
       "prefix": "en/",
-      "snapshotHash": "7944163c965a9ba1ec8a0f4e8c6014b8016e84f686756ab4c302f5a30e07c574",
+      "snapshotHash": "94a9684fbd0f25ecb0af0ae1d29d71e743dd6c2b2d4ec195d47398ae2be7b0ae",
       "contents": [
         {
           "id": "unheard-review",
