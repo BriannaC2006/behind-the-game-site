@@ -7,6 +7,11 @@
   "snapshotHash": "c7742457534c4d3e28c5e537b47d4abff2c56a795d556808f99875bc22b8c748",
   "contents": [
     {
+      "id": "pentiment-typography",
+      "slug": "pentiment-typography",
+      "title": "为什么《隐迹渐现》里，同一个人说话会换字体？"
+    },
+    {
       "id": "unheard-review",
       "slug": "unheard-review",
       "title": "疑案追声：同一分钟，隔壁发生了什么？"
@@ -121,7 +126,7 @@
     },
     {
       "path": "_next/static/chunks/943-c9ecbf40cf77b12e.js",
-      "sha256": "c7742457534c4d3e28c5e537b47d4abff2c56a795d556808f99875bc22b8c748"
+      "sha256": "571437907b206d1bfece114790c3d504d8e9c5be4253452fa095ed7ad29c83c7"
     },
     {
       "path": "_next/static/chunks/968-e7d4716c7c4b0c07.js",
@@ -1726,6 +1731,10 @@
     {
       "path": "en/uploads/557600-4.jpg",
       "sha256": "bd93aad2f8d52a60a419a4d380b5487829cf392811c48287a502497491b33913"
+    },
+    {
+      "path": "read/pentiment-typography/index.html",
+      "sha256": "543634464267072299ca57cb4bf3bfd7962da927168af9336cc47246521f367f"
     }
   ],
   "editions": [
@@ -1734,6 +1743,11 @@
       "prefix": "",
       "snapshotHash": "c7742457534c4d3e28c5e537b47d4abff2c56a795d556808f99875bc22b8c748",
       "contents": [
+        {
+          "id": "pentiment-typography",
+          "slug": "pentiment-typography",
+          "title": "为什么《隐迹渐现》里，同一个人说话会换字体？"
+        },
         {
           "id": "unheard-review",
           "slug": "unheard-review",
