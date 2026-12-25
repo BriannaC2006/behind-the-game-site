@@ -1022,7 +1022,7 @@
     },
     {
       "path": "explore/index.html",
-      "sha256": "72d0b47ea0d36eb70ef1b0c0285b10f553a6cf637c873554912f31cdf4c37997"
+      "sha256": "b8ac7ca0a2ec694f31be2226d42a2fb422f2f3c9ba25cfa4211e4aa6a8fe2b54"
     },
     {
       "path": "explore/index.txt",
@@ -1042,7 +1042,7 @@
     },
     {
       "path": "features/index.html",
-      "sha256": "12be19c8349900e65a6db273592406b68634e3dfcfb3d6f2820da955266e0559"
+      "sha256": "57a8a80ce1d2da9006247c93e18233f6162621f906208c79278081468954133c"
     },
     {
       "path": "features/index.txt",
@@ -1734,7 +1734,7 @@
     },
     {
       "path": "read/pentiment-typography/index.html",
-      "sha256": "543634464267072299ca57cb4bf3bfd7962da927168af9336cc47246521f367f"
+      "sha256": "da74c41d86fe1604694026bcf3c260244044d766babad2a9bb0e4d4f0be84c2a"
     }
   ],
   "editions": [
