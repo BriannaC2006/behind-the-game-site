@@ -1734,7 +1734,27 @@
     },
     {
       "path": "read/pentiment-typography/index.html",
-      "sha256": "da74c41d86fe1604694026bcf3c260244044d766babad2a9bb0e4d4f0be84c2a"
+      "sha256": "969f7a83a1de787b026aebe8e8a9485a7a9e8b9138a7f24becbb366539b5e28d"
+    },
+    {
+      "path": "uploads/pentiment-amen.jpg",
+      "sha256": "cb5fef777762d8ad08c8ce93fc42d29060e70c0048c1dfc3f89268d07bca791d"
+    },
+    {
+      "path": "uploads/pentiment-aedoc.jpg",
+      "sha256": "cccbf73204660a29d6225ba443645e8ba7e129403e2dfbebe30c1c951e5ec252"
+    },
+    {
+      "path": "uploads/pentiment-veronica.jpg",
+      "sha256": "0065070abbbb18c059a172e36962be5c022a9de13f1180b66db9f1e6a4ed2e31"
+    },
+    {
+      "path": "uploads/pentiment-manuscript.jpg",
+      "sha256": "f352e4a4034476ef11dab13d90da443f3c5f5c60f254ec4e9491400201c81062"
+    },
+    {
+      "path": "uploads/pentiment-pasture.jpg",
+      "sha256": "1f080ba9f4da420fb861c1a5d467ed9b7660819496fbfcec0a89d3fc7f738852"
     }
   ],
   "editions": [
